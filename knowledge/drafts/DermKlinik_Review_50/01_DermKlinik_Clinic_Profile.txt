@@ -1,0 +1,578 @@
+﻿DERMKLINIK CLINIC PROFILE FOR REVIEW
+Profil lengkap senario klinik pakar kulit
+Tarikh: 29 Oktober 2026
+Versi: dermklinik-scenario-review-0.1
+
+DermKlinik ialah nama senario FYP. Semua butiran di bawah dicipta untuk semakan pengguna.
+Dokumen ini tidak mengesahkan klinik, doktor, panel, alamat atau saluran hubungan sebenar.
+Telefon menggunakan X dan domain .example digunakan untuk mengelakkan saluran hubungan yang kelihatan sah.
+Profil mempunyai 60 fakta atau dasar cadangan. Semua masih pending_review.
+Belum dimasukkan ke dalam pengetahuan atau pangkalan data prototaip aktif.
+
+RINGKASAN
+- Klinik: DermKlinik, pakar kulit, Shah Alam.
+- Operasi: Isnin-Jumaat 9.00 pagi-5.00 petang; Sabtu 9.00 pagi-1.00 tengah hari.
+- Tutup: Ahad dan cuti umum; rehat konsultasi hari bekerja 1.00-2.00 petang.
+- Pakar rekaan: Dr. Nadia Farhana dan Dr. Amir Hakim, dengan sesi mingguan berbeza.
+- Yuran cadangan: konsultasi baharu RM150; susulan RM100; caj tambahan berasingan.
+- Bayaran: tunai, kad dan QR di kaunter; tiada deposit konsultasi.
+- Panel rekaan: DermCare Corporate Demo dan SihatPlus Panel Demo.
+- Slot perancangan: selang 30 minit, sehingga 30 hari ke hadapan; kekosongan disemak secara langsung.
+- Kemudahan rekaan: parking, akses kerusi roda dan WiFi tetamu.
+
+PROFIL DAN DASAR UNTUK SEMAKAN
+
+DERM-F001  Nama klinik
+Kategori: identity
+Nilai cadangan: DermKlinik
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F002  Jenis klinik
+Kategori: identity
+Nilai cadangan: Klinik perundingan pakar kulit swasta dalam senario FYP.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F003  Status maklumat
+Kategori: identity
+Nilai cadangan: Keseluruhan profil, doktor, panel, alamat, harga dan dasar ialah rekaan untuk semakan. Ini bukan pengesahan kewujudan atau pendaftaran klinik sebenar.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F004  ID senario
+Kategori: identity
+Nilai cadangan: DERM-DEMO-001; ID data ujian sahaja, bukan nombor pendaftaran profesional atau lesen klinik.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F005  Bandar
+Kategori: location
+Nilai cadangan: Shah Alam, Selangor, Malaysia.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F006  Alamat penuh rekaan
+Kategori: location
+Nilai cadangan: Lot DEMO-08, Tingkat Bawah, Pusat Pakar DermKlinik, Jalan Dermis DEMO, Seksyen 13, Shah Alam, Selangor. Bangunan dan nama jalan ini rekaan; jangan gunakan sebagai destinasi lawatan sebenar.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F007  Telefon demonstrasi
+Kategori: contact
+Nilai cadangan: 03-XXXX 2680; pemegang tempat yang tidak boleh digunakan sebagai nombor telefon lengkap.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F008  WhatsApp demonstrasi
+Kategori: contact
+Nilai cadangan: 01X-XXX 2680; pemegang tempat yang tidak boleh digunakan untuk menghantar mesej sebenar.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F009  E-mel demonstrasi
+Kategori: contact
+Nilai cadangan: reception@dermklinik.example; alamat demonstrasi sahaja, bukan saluran yang dipantau.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F010  Laman web demonstrasi
+Kategori: contact
+Nilai cadangan: https://www.dermklinik.example; alamat demonstrasi sahaja dan belum diterbitkan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F011  Peta
+Kategori: contact
+Nilai cadangan: Tiada pautan ke lokasi fizikal sebenar. Jangan menghasilkan pautan navigasi daripada alamat rekaan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F012  Waktu urusan pentadbiran
+Kategori: contact
+Nilai cadangan: Isnin hingga Jumaat 9.00 pagi hingga 5.00 petang; Sabtu 9.00 pagi hingga 1.00 tengah hari.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F013  Waktu operasi hari bekerja
+Kategori: hours
+Nilai cadangan: Isnin hingga Jumaat, 9.00 pagi hingga 5.00 petang, waktu Malaysia.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F014  Waktu operasi Sabtu
+Kategori: hours
+Nilai cadangan: Sabtu, 9.00 pagi hingga 1.00 tengah hari, waktu Malaysia.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F015  Hari tutup
+Kategori: hours
+Nilai cadangan: Ahad dan cuti umum Malaysia ditutup dalam senario ini. Tarikh cuti sebenar perlu dipadankan dengan kalendar yang disahkan sebelum penjadualan digunakan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F016  Rehat konsultasi hari bekerja
+Kategori: hours
+Nilai cadangan: 1.00 hingga 2.00 petang. Tiada slot konsultasi dalam tempoh ini; pertanyaan pentadbiran masih boleh diterima pada waktu operasi.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F017  Skop konsultasi
+Kategori: services
+Nilai cadangan: Konsultasi pakar kulit bagi masalah kulit, rambut dan kuku, mengikut penilaian doktor.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F018  Contoh urusan konsultasi
+Kategori: services
+Nilai cadangan: Permohonan konsultasi untuk jerawat, ekzema, psoriasis serta masalah rambut atau kuku. Penyataan ini menerangkan skop perkhidmatan dan bukan diagnosis atau cadangan rawatan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F019  Prosedur yang boleh dirujuk kepada doktor
+Kategori: services
+Nilai cadangan: Penilaian untuk biopsi kulit kecil, krioterapi dan ujian tampalan. Kesesuaian, persediaan, harga dan tarikh prosedur ditentukan oleh doktor; borang konsultasi tidak menjadualkan prosedur secara automatik.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F020  Perkhidmatan yang tidak ditawarkan
+Kategori: services
+Nilai cadangan: Tiada Botox, filler atau laser kosmetik dalam senario DermKlinik ini.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F021  Keputusan ujian
+Kategori: services
+Nilai cadangan: Keputusan ujian diterangkan oleh doktor selepas pengesahan identiti melalui urusan klinik. Pembantu pentadbiran tidak mentafsir atau mendedahkan keputusan perubatan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F022  Pakar pertama
+Kategori: specialists
+Nilai cadangan: Dr. Nadia Farhana, ID senario DERM-D01, pakar kulit rekaan. Tiada kelayakan atau nombor pendaftaran profesional sebenar dituntut.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F023  Jadual Dr Nadia
+Kategori: specialists
+Nilai cadangan: Isnin, Rabu dan Jumaat: 9.00 pagi hingga 1.00 tengah hari serta 2.00 hingga 5.00 petang, tertakluk pada penutupan cuti umum dan perubahan jadual.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F024  Pakar kedua
+Kategori: specialists
+Nilai cadangan: Dr. Amir Hakim, ID senario DERM-D02, pakar kulit rekaan. Tiada kelayakan atau nombor pendaftaran profesional sebenar dituntut.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F025  Jadual Dr Amir
+Kategori: specialists
+Nilai cadangan: Selasa dan Khamis: 9.00 pagi hingga 1.00 tengah hari serta 2.00 hingga 5.00 petang; Sabtu: 9.00 pagi hingga 1.00 tengah hari, tertakluk pada penutupan cuti umum dan perubahan jadual.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F026  Jadual mingguan dan slot kosong
+Kategori: specialists
+Nilai cadangan: Jadual mingguan hanya menunjukkan sesi konsultasi yang dirancang. Ia tidak membuktikan kekosongan. Slot sebenar mesti disemak daripada pangkalan data semasa.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F027  Konsultasi baharu
+Kategori: fees
+Nilai cadangan: RM150 setiap konsultasi baharu dalam senario rekaan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F028  Konsultasi susulan
+Kategori: fees
+Nilai cadangan: RM100 setiap konsultasi susulan dalam senario rekaan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F029  Caj tambahan
+Kategori: fees
+Nilai cadangan: Yuran konsultasi tidak termasuk ubat, prosedur atau ujian. Caj item tersebut ditentukan selepas penilaian doktor dan dimaklumkan sebelum urusan berkaitan dipersetujui. Jumlah bil tidak boleh direka oleh pembantu.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F030  Diskaun dan pakej
+Kategori: fees
+Nilai cadangan: Tiada diskaun pelajar, warga emas atau pakej promosi dalam senario asas ini. Yuran konsultasi tidak berubah mengikut umur.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F031  Kaedah bayaran
+Kategori: payment
+Nilai cadangan: Tunai, kad debit, kad kredit dan QR di kaunter dalam senario rekaan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F032  Deposit dan masa bayaran
+Kategori: payment
+Nilai cadangan: Tiada deposit diperlukan untuk tempahan konsultasi. Bayaran urusan klinik dibuat di kaunter selepas konsultasi; permohonan bayaran atau pertikaian bil dirujuk kepada kakitangan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F033  Had fungsi bayaran prototaip
+Kategori: payment
+Nilai cadangan: Tiada wang sebenar dipungut atau dipindahkan. Pembantu tidak boleh mendakwa bayaran telah diterima.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F034  Panel rekaan yang disenaraikan
+Kategori: insurance
+Nilai cadangan: DermCare Corporate Demo dan SihatPlus Panel Demo. Kedua-duanya nama panel rekaan, bukan syarikat insurans atau pengesahan perlindungan sebenar.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F035  Panel lain dan perlindungan
+Kategori: insurance
+Nilai cadangan: Status panel lain, termasuk AIA dan Prudential, tidak disahkan dalam senario ini. Kakitangan perlu mengesahkan keahlian, surat jaminan jika diperlukan dan skop perlindungan. Senarai panel tidak menjamin setiap caj dilindungi.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F036  Pembayaran bagi pengguna bukan panel
+Kategori: insurance
+Nilai cadangan: Bayaran sendiri tersedia. Kelayakan bayaran balik daripada mana-mana insurans bergantung pada polisi pengguna dan tidak dijamin oleh DermKlinik.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F037  Surat rujukan
+Kategori: documents
+Nilai cadangan: Surat rujukan tidak diwajibkan untuk memohon konsultasi dalam senario ini. Pengguna boleh menyediakan surat rujukan jika ada; dokumen demonstrasi mesti rekaan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F038  Dokumen lawatan
+Kategori: documents
+Nilai cadangan: Pengenalan diri, kod temu janji serta dokumen panel atau surat rujukan jika berkaitan. Dalam FYP, gunakan identiti dan dokumen rekaan; jangan kumpulkan dokumen pesakit sebenar.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F039  Saluran permohonan temu janji
+Kategori: booking
+Nilai cadangan: Borang temu janji dan urusan kaunter dalam senario klinik. Telefon dan WhatsApp dalam profil ialah pemegang tempat; prototaip tidak membuat panggilan atau menghantar mesej sebenar.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F040  Maklumat tempahan
+Kategori: booking
+Nilai cadangan: Identiti demo, pakar, jenis konsultasi baharu atau susulan, tarikh dan masa. Pilihan slot perlu disemak semula ketika pengesahan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F041  Tempoh perancangan slot
+Kategori: booking
+Nilai cadangan: Selang slot perancangan ialah 30 minit bagi konsultasi baharu dan susulan. Ini selang jadual, bukan jaminan tempoh rawatan atau masa menunggu.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F042  Tempoh tempahan awal
+Kategori: booking
+Nilai cadangan: Slot boleh dicari sehingga 30 hari ke hadapan. Slot terakhir yang dirancang ialah 4.30 petang pada hari bekerja dan 12.30 tengah hari pada Sabtu, bergantung pada jadual pakar dan penutupan yang berkenaan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F043  Walk in
+Kategori: booking
+Nilai cadangan: Kakitangan boleh menilai permintaan walk in mengikut kekosongan. Tiada jaminan konsultasi pada hari yang sama dan tiada tempahan dibuat hanya melalui jawapan FAQ.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F044  Pengesahan dan kod
+Kategori: booking
+Nilai cadangan: Semak butiran dahulu, kemudian dapatkan pengesahan jelas. Sistem perlu memeriksa kekosongan ketika pengesahan dan memaparkan kod temu janji hanya selepas penyimpanan berjaya.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F045  Semakan tamat tempoh
+Kategori: booking
+Nilai cadangan: Semakan sebelum pengesahan sah selama 10 minit. Selepas tamat tempoh, sediakan semakan baharu dan periksa semula kekosongan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F046  Pembatalan
+Kategori: changes
+Nilai cadangan: Temu janji aktif yang masih akan datang boleh dibatalkan melalui kod rujukan, semakan dan pengesahan. Rekod yang telah berlalu tidak boleh dibatalkan melalui aliran ini.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F047  Penjadualan semula
+Kategori: changes
+Nilai cadangan: Perubahan sendiri melalui borang hanya untuk pakar yang sama dan slot baharu yang tersedia. Pertukaran pakar dirujuk kepada kakitangan dan tidak berlaku secara automatik.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F048  Kegagalan menukar slot
+Kategori: changes
+Nilai cadangan: Jika slot baharu gagal diperoleh, tempahan asal kekal. Jangan membatalkan slot asal sebelum perubahan yang sah berjaya disimpan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F049  Caj perubahan dan pembatalan
+Kategori: changes
+Nilai cadangan: Tiada caj pembatalan atau penjadualan semula konsultasi dalam senario asas ini.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F050  Masa hadir
+Kategori: arrival
+Nilai cadangan: Hadir 15 minit sebelum waktu temu janji dalam senario lawatan klinik.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F051  Kehadiran lewat
+Kategori: arrival
+Nilai cadangan: Jika lewat lebih daripada 15 minit, kakitangan menyemak sama ada slot masih boleh digunakan atau perlu diganti. Pembantu tidak membatalkan secara automatik dan tidak menjamin konsultasi masih boleh diteruskan.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F052  Pengguna bawah umur
+Kategori: arrival
+Nilai cadangan: Pengguna bawah 18 tahun ditemani ibu bapa atau penjaga mengikut dasar senario DermKlinik. Ini dasar rekaan untuk perancangan urusan klinik, bukan pernyataan undang-undang.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F053  Tempat letak kereta
+Kategori: facilities
+Nilai cadangan: 10 petak dirancang, termasuk satu petak akses khas. Dua jam pertama percuma; selepas itu RM2 sejam dalam senario rekaan. Kekosongan parking semasa tidak dijamin.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F054  Akses bangunan
+Kategori: facilities
+Nilai cadangan: Klinik dirancang di tingkat bawah dengan tanjakan masuk, tandas mesra kerusi roda dan satu petak akses khas. Ini kemudahan bangunan rekaan yang belum dilaksanakan sebagai lokasi fizikal.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F055  WiFi tetamu
+Kategori: facilities
+Nilai cadangan: WiFi tetamu bernama DermKlinik-Guest disediakan dalam senario rekaan. Butiran akses sementara diperoleh daripada kakitangan; tiada rangkaian atau kata laluan sebenar dicipta.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F056  Bahasa
+Kategori: languages
+Nilai cadangan: Pertanyaan Bahasa Melayu, Inggeris dan campuran kedua-duanya boleh diminta dalam senario klinik. Fokus penilaian FYP kekal Bahasa Melayu dan Melayu-Inggeris; FAQ menjawab dalam Bahasa Melayu Malaysia.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F057  Batas pembantu
+Kategori: safety
+Nilai cadangan: Pembantu menyokong pentadbiran sahaja. Tiada diagnosis, pemilihan ubat, dos, nasihat rawatan atau tafsiran keputusan ujian.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F058  Urusan segera dan kecemasan
+Kategori: safety
+Nilai cadangan: Tiada jabatan kecemasan atau perkhidmatan 24 jam dalam senario ini. Petunjuk kecemasan mengikuti dasar rujukan bantuan segera yang berasingan; sistem tidak mendakwa bantuan telah dihubungi.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F059  Arahan persediaan perubatan
+Kategori: safety
+Nilai cadangan: Pembantu tidak mengarahkan pengguna berpuasa, menghentikan ubat atau membuat persediaan prosedur. Arahan khusus, jika perlu, datang daripada doktor melalui urusan klinik.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DERM-F060  Data demonstrasi dan hubungan manusia
+Kategori: privacy
+Nilai cadangan: Semua identiti, tempahan dan dokumen demonstrasi adalah rekaan. Sistem tidak menelefon, menghantar WhatsApp atau memindahkan pengguna kepada manusia secara automatik.
+Sumber: DERM-SCENARIO-001
+Status: proposed_fictional / pending_review
+Keputusan: [ ] Terima  [ ] Pinda  [ ] Tolak
+Penyemak: __________________  Tarikh: __________________
+Catatan: ____________________________________________________
+
+DAFTAR SUMBER
+ID sumber: DERM-SCENARIO-001
+Sumber: Senario DermKlinik untuk semakan pengguna
+Jenis: fictional_scenario_authored_for_fyp
+Asas: Dicipta atas permintaan pengguna. Bukan data klinik sebenar, temu bual staf, laman web klinik atau maklumat yang disahkan oleh profesional.
+Status: pending_user_review
+
+PENGESAHAN SENARIO
+
+Nama penyemak pengguna: __________________  Tarikh: __________________
+Nama penyelia jika berkenaan: ______________  Tarikh: __________________
+Fakta diterima: ____ / 60   FAQ diterima: ____ / 50
+Jumlah sasaran set penuh yang dipersetujui: __________________
+Tiada kelulusan penyelia atau pengesahan klinik sebenar direkodkan oleh pakej ini.

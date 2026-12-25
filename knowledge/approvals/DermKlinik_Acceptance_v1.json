@@ -1,0 +1,15 @@
+{
+  "approval": {
+    "status": "accepted_development",
+    "approved_by": "user_in_chat",
+    "approved_date": "2026-10-29",
+    "basis": "User accepted the DermKlinik development scenario and confirmed integration; future edits remain permitted.",
+    "supervisor_approval_recorded": false,
+    "real_clinic_verification": false
+  },
+  "scenario_version": "dermklinik-1.0",
+  "faq_count": 50,
+  "administrative_faq_count": 47,
+  "runtime_safety_faq_count": 3,
+  "original_review_version": "dermklinik-scenario-review-0.1"
+}

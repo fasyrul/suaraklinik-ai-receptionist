@@ -1,0 +1,46 @@
+{
+  "version": "dermklinik-scenario-review-0.1",
+  "date": "2026-10-29",
+  "clinic_name": "DermKlinik",
+  "fictional": true,
+  "fact_count": 60,
+  "faq_count": 50,
+  "language_counts": {
+    "BM": 25,
+    "BM_EN": 25
+  },
+  "category_counts": {
+    "hours": 5,
+    "location_contact": 5,
+    "services": 5,
+    "specialists": 5,
+    "fees_payment": 5,
+    "insurance_referral": 5,
+    "booking": 5,
+    "changes": 5,
+    "arrival_documents": 5,
+    "facilities_scope": 5
+  },
+  "all_pending_review": true,
+  "approved_for_index_count": 0,
+  "source": {
+    "source_id": "DERM-SCENARIO-001",
+    "title": "Senario DermKlinik untuk semakan pengguna",
+    "source_type": "fictional_scenario_authored_for_fyp",
+    "date": "2026-10-29",
+    "version": "dermklinik-scenario-review-0.1",
+    "basis": "Dicipta atas permintaan pengguna. Bukan data klinik sebenar, temu bual staf, laman web klinik atau maklumat yang disahkan oleh profesional.",
+    "approval_status": "pending_user_review",
+    "approved_by": "",
+    "approved_date": ""
+  },
+  "dataset_role": "knowledge_development_review",
+  "live_files_sha256": {
+    "clinic_data.json": "ede61dab22cf9d8a5a3380cd20303836055eb5afc6f0f0f377dc6ecfa85026e8",
+    "knowledge\\extra_faqs.json": "035f599cfcb3bb6fc7c5b1fd4f0b2672dfc7bb5560e019f26f2dbd11cf577d5f",
+    "knowledge\\index_manifest.json": "ee3e03849f499f42dd74792998cf68a617434781bbcd85b11ebb67c16b9985df"
+  },
+  "live_files_unchanged": true,
+  "public_holiday_dates_invented": false,
+  "real_contact_endpoints_created": false
+}

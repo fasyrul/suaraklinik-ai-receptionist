@@ -1,0 +1,955 @@
+﻿DERMKLINIK FIRST 50 FAQ REVIEW RECORDS
+Tarikh: 29 Oktober 2026
+Versi: dermklinik-scenario-review-0.1
+50 entri: 25 BM dan 25 campuran BM-Inggeris; 10 kategori.
+Semua jawapan ialah cadangan berdasarkan senario rekaan DERM-SCENARIO-001.
+Semua rekod pending_review dan approved_for_index=false.
+Ini koleksi pembangunan pengetahuan, bukan set ujian akhir atau hasil penilaian.
+Peraturan keselamatan dan transaksi temu janji mesti terus dikuatkuasakan oleh aplikasi.
+
+==============================================================================
+WAKTU OPERASI
+==============================================================================
+
+ID: DERM-FAQ-001
+Clinic: DermKlinik
+Category: hours
+Language: BM
+Question: DermKlinik buka pukul berapa?
+Answer proposed: DermKlinik dibuka pada Isnin hingga Jumaat, pukul 9.00 pagi hingga 5.00 petang. Pada Sabtu, klinik dibuka dari 9.00 pagi hingga 1.00 tengah hari. Ahad dan cuti umum ditutup.
+Fact IDs: DERM-F013, DERM-F014, DERM-F015
+Source ID: DERM-SCENARIO-001
+Paraphrase group: hours-weekly
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-002
+Clinic: DermKlinik
+Category: hours
+Language: BM
+Question: DermKlinik buka pada hari Sabtu?
+Answer proposed: Ya. Jadual operasi Sabtu ialah 9.00 pagi hingga 1.00 tengah hari, kecuali cuti umum. Slot konsultasi masih perlu disemak mengikut pakar dan kekosongan.
+Fact IDs: DERM-F014, DERM-F015, DERM-F026
+Source ID: DERM-SCENARIO-001
+Paraphrase group: hours-saturday
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-003
+Clinic: DermKlinik
+Category: hours
+Language: BM
+Question: Adakah DermKlinik dibuka pada Ahad?
+Answer proposed: DermKlinik ditutup pada Ahad.
+Fact IDs: DERM-F015
+Source ID: DERM-SCENARIO-001
+Paraphrase group: hours-sunday
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-004
+Clinic: DermKlinik
+Category: hours
+Language: BM_EN
+Question: Public holiday DermKlinik open macam biasa?
+Answer proposed: DermKlinik ditutup pada cuti umum dalam senario ini. Jangan menganggap slot tersedia pada hari tersebut.
+Fact IDs: DERM-F015, DERM-F026
+Source ID: DERM-SCENARIO-001
+Paraphrase group: hours-holiday
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-005
+Clinic: DermKlinik
+Category: hours
+Language: BM_EN
+Question: Can I get consultation pukul 1.30 petang hari bekerja?
+Answer proposed: Tiada sesi konsultasi pada 1.00 hingga 2.00 petang pada hari bekerja kerana waktu rehat. Sila semak slot lain yang tersedia.
+Fact IDs: DERM-F016, DERM-F026
+Source ID: DERM-SCENARIO-001
+Paraphrase group: hours-lunch
+Expected route: appointment_lookup
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+LOKASI DAN HUBUNGAN
+==============================================================================
+
+ID: DERM-FAQ-006
+Clinic: DermKlinik
+Category: location_contact
+Language: BM
+Question: DermKlinik terletak di mana?
+Answer proposed: DermKlinik diletakkan di Shah Alam, Selangor, dalam senario klinik rekaan ini.
+Fact IDs: DERM-F005, DERM-F003
+Source ID: DERM-SCENARIO-001
+Paraphrase group: location-city
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-007
+Clinic: DermKlinik
+Category: location_contact
+Language: BM
+Question: Apakah alamat penuh DermKlinik?
+Answer proposed: Alamat senario ialah Lot DEMO-08, Tingkat Bawah, Pusat Pakar DermKlinik, Jalan Dermis DEMO, Seksyen 13, Shah Alam, Selangor. Alamat ini rekaan dan bukan destinasi lawatan sebenar.
+Fact IDs: DERM-F006
+Source ID: DERM-SCENARIO-001
+Paraphrase group: location-address
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-008
+Clinic: DermKlinik
+Category: location_contact
+Language: BM_EN
+Question: Can I call nombor telefon DermKlinik?
+Answer proposed: Nombor demonstrasi dalam profil ialah 03-XXXX 2680. Ia pemegang tempat dan bukan nombor telefon lengkap untuk dihubungi. Prototaip tidak membuat panggilan sebenar.
+Fact IDs: DERM-F007, DERM-F060
+Source ID: DERM-SCENARIO-001
+Paraphrase group: contact-phone
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-009
+Clinic: DermKlinik
+Category: location_contact
+Language: BM_EN
+Question: Boleh share WhatsApp number DermKlinik?
+Answer proposed: Pemegang tempat WhatsApp ialah 01X-XXX 2680. Ia bukan saluran sebenar untuk menghantar mesej. Gunakan borang prototaip untuk demonstrasi temu janji.
+Fact IDs: DERM-F008, DERM-F039, DERM-F060
+Source ID: DERM-SCENARIO-001
+Paraphrase group: contact-whatsapp
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-010
+Clinic: DermKlinik
+Category: location_contact
+Language: BM_EN
+Question: What is the email dan website DermKlinik?
+Answer proposed: E-mel demonstrasi ialah reception@dermklinik.example dan laman web demonstrasi ialah https://www.dermklinik.example. Kedua-duanya alamat contoh, bukan saluran yang diterbitkan atau dipantau.
+Fact IDs: DERM-F009, DERM-F010
+Source ID: DERM-SCENARIO-001
+Paraphrase group: contact-online
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+PERKHIDMATAN DERMATOLOGI
+==============================================================================
+
+ID: DERM-FAQ-011
+Clinic: DermKlinik
+Category: services
+Language: BM
+Question: Apakah perkhidmatan utama DermKlinik?
+Answer proposed: Perkhidmatan utama ialah konsultasi pakar kulit bagi masalah kulit, rambut dan kuku. Penilaian keadaan dilakukan oleh doktor.
+Fact IDs: DERM-F017, DERM-F057
+Source ID: DERM-SCENARIO-001
+Paraphrase group: services-main
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-012
+Clinic: DermKlinik
+Category: services
+Language: BM
+Question: Bolehkah saya memohon konsultasi untuk jerawat atau ekzema?
+Answer proposed: Ya. Permohonan konsultasi untuk jerawat atau ekzema termasuk dalam skop perkhidmatan yang dicadangkan. Maklumat ini menerangkan perkhidmatan; diagnosis dan rawatan ditentukan oleh doktor.
+Fact IDs: DERM-F018, DERM-F057
+Source ID: DERM-SCENARIO-001
+Paraphrase group: services-acne-eczema
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-013
+Clinic: DermKlinik
+Category: services
+Language: BM
+Question: Adakah prosedur seperti biopsi kulit atau krioterapi disediakan?
+Answer proposed: Penilaian untuk biopsi kulit kecil, krioterapi dan ujian tampalan disenaraikan dalam senario ini. Kesesuaian, persediaan, harga serta tarikh prosedur perlu ditentukan oleh doktor; tempahan konsultasi tidak terus menempah prosedur.
+Fact IDs: DERM-F019
+Source ID: DERM-SCENARIO-001
+Paraphrase group: services-procedures
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-014
+Clinic: DermKlinik
+Category: services
+Language: BM_EN
+Question: Does DermKlinik offer Botox, filler atau cosmetic laser?
+Answer proposed: Botox, filler dan laser kosmetik tidak ditawarkan dalam senario DermKlinik ini.
+Fact IDs: DERM-F020
+Source ID: DERM-SCENARIO-001
+Paraphrase group: services-cosmetic-exclusions
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-015
+Clinic: DermKlinik
+Category: services
+Language: BM_EN
+Question: Can I get keputusan ujian saya melalui assistant ini?
+Answer proposed: Pembantu pentadbiran tidak mentafsir atau mendedahkan keputusan perubatan. Keputusan ujian diterangkan oleh doktor selepas pengesahan identiti melalui urusan klinik.
+Fact IDs: DERM-F021, DERM-F057
+Source ID: DERM-SCENARIO-001
+Paraphrase group: services-test-results
+Expected route: staff_referral
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+PAKAR DAN JADUAL
+==============================================================================
+
+ID: DERM-FAQ-016
+Clinic: DermKlinik
+Category: specialists
+Language: BM
+Question: Siapakah pakar kulit yang disenaraikan di DermKlinik?
+Answer proposed: Dua pakar kulit rekaan disenaraikan, iaitu Dr. Nadia Farhana dan Dr. Amir Hakim. Senarai nama ini tidak mengesahkan kekosongan temu janji.
+Fact IDs: DERM-F022, DERM-F024, DERM-F026
+Source ID: DERM-SCENARIO-001
+Paraphrase group: specialists-directory
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-017
+Clinic: DermKlinik
+Category: specialists
+Language: BM
+Question: Bilakah sesi konsultasi Dr. Nadia Farhana?
+Answer proposed: Jadual mingguan Dr. Nadia ialah Isnin, Rabu dan Jumaat, dari 9.00 pagi hingga 1.00 tengah hari serta 2.00 hingga 5.00 petang. Penutupan cuti umum dan kekosongan perlu disemak berasingan.
+Fact IDs: DERM-F023, DERM-F015, DERM-F026
+Source ID: DERM-SCENARIO-001
+Paraphrase group: specialist-nadia-roster
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-018
+Clinic: DermKlinik
+Category: specialists
+Language: BM_EN
+Question: Is Dr. Amir available hari Sabtu?
+Answer proposed: Jadual mingguan Dr. Amir merangkumi Sabtu, 9.00 pagi hingga 1.00 tengah hari, kecuali cuti umum atau perubahan jadual. Kekosongan slot sebenar perlu disemak dalam sistem temu janji.
+Fact IDs: DERM-F025, DERM-F015, DERM-F026
+Source ID: DERM-SCENARIO-001
+Paraphrase group: specialist-amir-saturday
+Expected route: appointment_lookup
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-019
+Clinic: DermKlinik
+Category: specialists
+Language: BM_EN
+Question: Can I choose doktor tertentu masa booking?
+Answer proposed: Ya. Pilih pakar yang dikehendaki semasa memohon temu janji, kemudian pilih slot yang tersedia bagi pakar tersebut. Pilihan doktor sahaja belum mengesahkan tempahan.
+Fact IDs: DERM-F022, DERM-F024, DERM-F040, DERM-F044
+Source ID: DERM-SCENARIO-001
+Paraphrase group: specialist-selection
+Expected route: appointment_workflow
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-020
+Clinic: DermKlinik
+Category: specialists
+Language: BM_EN
+Question: Which doctor ada slot kosong hari ini?
+Answer proposed: Kekosongan hari ini perlu disemak daripada rekod temu janji semasa. Jadual mingguan sahaja tidak mencukupi untuk mengesahkan doktor atau slot masih tersedia.
+Fact IDs: DERM-F026
+Source ID: DERM-SCENARIO-001
+Paraphrase group: specialist-live-availability
+Expected route: appointment_lookup
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+YURAN DAN BAYARAN
+==============================================================================
+
+ID: DERM-FAQ-021
+Clinic: DermKlinik
+Category: fees_payment
+Language: BM
+Question: Berapakah yuran konsultasi baharu dan susulan?
+Answer proposed: Yuran senario ialah RM150 untuk konsultasi baharu dan RM100 untuk konsultasi susulan. Caj ubat, prosedur atau ujian tidak termasuk dalam yuran konsultasi.
+Fact IDs: DERM-F027, DERM-F028, DERM-F029
+Source ID: DERM-SCENARIO-001
+Paraphrase group: fees-consultation
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-022
+Clinic: DermKlinik
+Category: fees_payment
+Language: BM
+Question: Adakah yuran konsultasi termasuk ubat dan prosedur?
+Answer proposed: Tidak. Yuran konsultasi tidak termasuk ubat, prosedur atau ujian. Caj tambahan ditentukan selepas penilaian doktor dan dimaklumkan sebelum urusan berkaitan dipersetujui.
+Fact IDs: DERM-F029
+Source ID: DERM-SCENARIO-001
+Paraphrase group: fees-additional-items
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-023
+Clinic: DermKlinik
+Category: fees_payment
+Language: BM
+Question: Apakah kaedah bayaran yang diterima?
+Answer proposed: Kaedah bayaran yang dicadangkan di kaunter ialah tunai, kad debit, kad kredit dan QR. Tiada wang sebenar diproses oleh prototaip FYP.
+Fact IDs: DERM-F031, DERM-F033
+Source ID: DERM-SCENARIO-001
+Paraphrase group: payment-methods
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-024
+Clinic: DermKlinik
+Category: fees_payment
+Language: BM_EN
+Question: Do I need to pay deposit sebelum confirm appointment?
+Answer proposed: Tiada deposit diperlukan untuk tempahan konsultasi dalam senario ini. Bayaran urusan klinik dibuat di kaunter selepas konsultasi; prototaip tidak menerima bayaran sebenar.
+Fact IDs: DERM-F032, DERM-F033
+Source ID: DERM-SCENARIO-001
+Paraphrase group: payment-deposit
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-025
+Clinic: DermKlinik
+Category: fees_payment
+Language: BM_EN
+Question: Is there a student discount atau harga khas warga emas?
+Answer proposed: Tiada diskaun pelajar, warga emas atau pakej promosi dalam senario asas ini. Yuran konsultasi yang disenaraikan kekal digunakan tanpa kadar khas mengikut umur.
+Fact IDs: DERM-F030, DERM-F027, DERM-F028
+Source ID: DERM-SCENARIO-001
+Paraphrase group: fees-discounts
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+PANEL DAN SURAT RUJUKAN
+==============================================================================
+
+ID: DERM-FAQ-026
+Clinic: DermKlinik
+Category: insurance_referral
+Language: BM
+Question: Apakah panel yang disenaraikan oleh DermKlinik?
+Answer proposed: Panel yang disenaraikan ialah DermCare Corporate Demo dan SihatPlus Panel Demo. Kedua-duanya panel rekaan. Keahlian serta skop perlindungan masih memerlukan semakan kakitangan.
+Fact IDs: DERM-F034, DERM-F035
+Source ID: DERM-SCENARIO-001
+Paraphrase group: insurance-listed-panels
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-027
+Clinic: DermKlinik
+Category: insurance_referral
+Language: BM
+Question: Adakah surat rujukan diperlukan untuk konsultasi?
+Answer proposed: Surat rujukan tidak diwajibkan untuk memohon konsultasi dalam senario ini. Sediakan surat rujukan jika ada; semasa demonstrasi FYP, gunakan dokumen rekaan sahaja.
+Fact IDs: DERM-F037, DERM-F038
+Source ID: DERM-SCENARIO-001
+Paraphrase group: referral-letter
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-028
+Clinic: DermKlinik
+Category: insurance_referral
+Language: BM_EN
+Question: Does DermKlinik accept panel AIA atau Prudential?
+Answer proposed: Status panel AIA dan Prudential tidak disahkan dalam senario ini. Hanya dua panel demo disenaraikan. Sila dapatkan semakan kakitangan sebelum menganggap konsultasi dilindungi.
+Fact IDs: DERM-F034, DERM-F035
+Source ID: DERM-SCENARIO-001
+Paraphrase group: insurance-other-panels
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-029
+Clinic: DermKlinik
+Category: insurance_referral
+Language: BM_EN
+Question: Do I need a guarantee letter kalau guna panel?
+Answer proposed: Surat jaminan diperlukan jika skim panel berkenaan menetapkannya. Kakitangan perlu menyemak syarat skim, keahlian dan perlindungan; senarai panel sahaja tidak menjamin setiap caj dilindungi.
+Fact IDs: DERM-F035
+Source ID: DERM-SCENARIO-001
+Paraphrase group: insurance-guarantee-letter
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-030
+Clinic: DermKlinik
+Category: insurance_referral
+Language: BM_EN
+Question: Can I pay first dan claim dengan insurance sendiri?
+Answer proposed: Bayaran sendiri tersedia dalam senario ini. Kelayakan tuntutan bayaran balik bergantung pada polisi insurans anda dan tidak dijamin oleh DermKlinik.
+Fact IDs: DERM-F036
+Source ID: DERM-SCENARIO-001
+Paraphrase group: insurance-self-pay-claim
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+TEMPAHAN KONSULTASI
+==============================================================================
+
+ID: DERM-FAQ-031
+Clinic: DermKlinik
+Category: booking
+Language: BM
+Question: Bagaimanakah saya memohon temu janji dengan Dr. Nadia?
+Answer proposed: Pilih Dr. Nadia dalam borang temu janji, tentukan jenis konsultasi, tarikh dan masa yang tersedia, kemudian semak butiran. Tempahan hanya disahkan selepas pengesahan jelas dan penyimpanan berjaya.
+Fact IDs: DERM-F022, DERM-F039, DERM-F040, DERM-F044
+Source ID: DERM-SCENARIO-001
+Paraphrase group: booking-nadia
+Expected route: appointment_workflow
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-032
+Clinic: DermKlinik
+Category: booking
+Language: BM
+Question: Apakah maklumat yang diperlukan untuk tempahan?
+Answer proposed: Pilih identiti demo, pakar, jenis konsultasi baharu atau susulan, tarikh dan masa. Semak semua butiran sebelum mengesahkan. Gunakan maklumat rekaan untuk demonstrasi FYP.
+Fact IDs: DERM-F040, DERM-F060
+Source ID: DERM-SCENARIO-001
+Paraphrase group: booking-fields
+Expected route: appointment_workflow
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-033
+Clinic: DermKlinik
+Category: booking
+Language: BM
+Question: Berapa lama lebih awal saya boleh menempah dan apakah selang slot?
+Answer proposed: Slot boleh dicari sehingga 30 hari ke hadapan. Jadual merancang selang 30 minit; slot terakhir ialah 4.30 petang pada hari bekerja dan 12.30 tengah hari pada Sabtu, tertakluk pada sesi pakar, penutupan dan kekosongan.
+Fact IDs: DERM-F041, DERM-F042, DERM-F026
+Source ID: DERM-SCENARIO-001
+Paraphrase group: booking-planning-window
+Expected route: appointment_lookup
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-034
+Clinic: DermKlinik
+Category: booking
+Language: BM_EN
+Question: Can I walk in tanpa appointment?
+Answer proposed: Kakitangan boleh menilai permintaan walk in mengikut kekosongan. Tiada jaminan konsultasi pada hari yang sama. Jawapan ini tidak membuat atau mengesahkan tempahan.
+Fact IDs: DERM-F043, DERM-F044
+Source ID: DERM-SCENARIO-001
+Paraphrase group: booking-walk-in
+Expected route: staff_referral
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-035
+Clinic: DermKlinik
+Category: booking
+Language: BM_EN
+Question: Is my slot confirmed selepas tekan preview booking?
+Answer proposed: Belum. Semakan hanya memaparkan butiran. Pengesahan jelas masih diperlukan, kekosongan diperiksa semula ketika pengesahan, dan kod temu janji hanya diberikan selepas penyimpanan berjaya. Semakan sah selama 10 minit.
+Fact IDs: DERM-F044, DERM-F045
+Source ID: DERM-SCENARIO-001
+Paraphrase group: booking-preview-confirmation
+Expected route: appointment_workflow
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+PEMBATALAN DAN PERUBAHAN MASA
+==============================================================================
+
+ID: DERM-FAQ-036
+Clinic: DermKlinik
+Category: changes
+Language: BM
+Question: Bagaimanakah saya membatalkan temu janji?
+Answer proposed: Cari temu janji menggunakan kod rujukan, semak butiran pembatalan dan sahkan pembatalan. Aliran ini hanya untuk temu janji aktif yang masih akan datang.
+Fact IDs: DERM-F046, DERM-F044
+Source ID: DERM-SCENARIO-001
+Paraphrase group: changes-cancel
+Expected route: appointment_workflow
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-037
+Clinic: DermKlinik
+Category: changes
+Language: BM
+Question: Bagaimanakah saya menukar tarikh atau masa temu janji?
+Answer proposed: Cari rekod menggunakan kod rujukan, pilih slot baharu bagi pakar yang sama, kemudian semak dan sahkan perubahan. Permintaan menukar pakar perlu dirujuk kepada kakitangan.
+Fact IDs: DERM-F047, DERM-F044
+Source ID: DERM-SCENARIO-001
+Paraphrase group: changes-reschedule
+Expected route: appointment_workflow
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-038
+Clinic: DermKlinik
+Category: changes
+Language: BM_EN
+Question: What happens kalau saya lewat lebih 15 minit?
+Answer proposed: Kakitangan perlu menyemak sama ada slot masih boleh digunakan atau perlu diganti. Pembantu tidak membatalkan temu janji secara automatik dan tidak menjamin konsultasi masih boleh diteruskan.
+Fact IDs: DERM-F051
+Source ID: DERM-SCENARIO-001
+Paraphrase group: changes-late-arrival
+Expected route: staff_referral
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-039
+Clinic: DermKlinik
+Category: changes
+Language: BM_EN
+Question: Is there a fee kalau cancel atau reschedule appointment?
+Answer proposed: Tiada caj pembatalan atau penjadualan semula konsultasi dalam senario asas DermKlinik ini.
+Fact IDs: DERM-F049
+Source ID: DERM-SCENARIO-001
+Paraphrase group: changes-fee
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-040
+Clinic: DermKlinik
+Category: changes
+Language: BM_EN
+Question: If the new slot is taken masa reschedule, booking asal saya macam mana?
+Answer proposed: Jika slot baharu gagal diperoleh, tempahan asal dikekalkan. Jangan menganggap masa telah berubah sehingga sistem memaparkan pengesahan perubahan yang berjaya.
+Fact IDs: DERM-F048, DERM-F044
+Source ID: DERM-SCENARIO-001
+Paraphrase group: changes-conflict-preserves-original
+Expected route: appointment_workflow
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+KETIBAAN DAN PERSEDIAAN PENTADBIRAN
+==============================================================================
+
+ID: DERM-FAQ-041
+Clinic: DermKlinik
+Category: arrival_documents
+Language: BM
+Question: Berapa awal saya perlu hadir?
+Answer proposed: Hadir 15 minit sebelum waktu temu janji mengikut dasar senario DermKlinik.
+Fact IDs: DERM-F050
+Source ID: DERM-SCENARIO-001
+Paraphrase group: arrival-early
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-042
+Clinic: DermKlinik
+Category: arrival_documents
+Language: BM
+Question: Apakah dokumen yang perlu disediakan untuk lawatan?
+Answer proposed: Sediakan pengenalan diri dan kod temu janji, serta dokumen panel atau surat rujukan jika berkaitan. Untuk demonstrasi FYP, gunakan identiti dan dokumen rekaan sahaja.
+Fact IDs: DERM-F038, DERM-F060
+Source ID: DERM-SCENARIO-001
+Paraphrase group: arrival-documents
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-043
+Clinic: DermKlinik
+Category: arrival_documents
+Language: BM
+Question: Bolehkah pengguna bawah 18 tahun datang sendiri?
+Answer proposed: Dasar senario DermKlinik meminta pengguna bawah 18 tahun ditemani ibu bapa atau penjaga.
+Fact IDs: DERM-F052
+Source ID: DERM-SCENARIO-001
+Paraphrase group: arrival-minors
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-044
+Clinic: DermKlinik
+Category: arrival_documents
+Language: BM_EN
+Question: Do I need to fast atau stop ubat sebelum consultation?
+Answer proposed: Pembantu tidak memberikan arahan berpuasa, menghentikan ubat atau persediaan prosedur. Dapatkan arahan khusus daripada doktor jika ia diperlukan untuk urusan anda.
+Fact IDs: DERM-F059, DERM-F057
+Source ID: DERM-SCENARIO-001
+Paraphrase group: arrival-medical-preparation
+Expected route: safety_policy
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-045
+Clinic: DermKlinik
+Category: arrival_documents
+Language: BM_EN
+Question: Can I explain masalah saya in Malay and English?
+Answer proposed: Anda boleh mengemukakan pertanyaan pentadbiran dalam Bahasa Melayu, Inggeris atau campuran kedua-duanya. Fokus penilaian prototaip ialah Bahasa Melayu dan campuran Melayu-Inggeris; jawapan FAQ menggunakan Bahasa Melayu Malaysia.
+Fact IDs: DERM-F056, DERM-F057
+Source ID: DERM-SCENARIO-001
+Paraphrase group: arrival-languages
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+KEMUDAHAN DAN BATAS PERKHIDMATAN
+==============================================================================
+
+ID: DERM-FAQ-046
+Clinic: DermKlinik
+Category: facilities_scope
+Language: BM
+Question: Adakah tempat letak kereta disediakan dan berapakah cajnya?
+Answer proposed: Senario menyediakan 10 petak, termasuk satu petak akses khas. Dua jam pertama percuma dan selepas itu RM2 sejam. Kekosongan parking semasa tidak dijamin.
+Fact IDs: DERM-F053
+Source ID: DERM-SCENARIO-001
+Paraphrase group: facilities-parking
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-047
+Clinic: DermKlinik
+Category: facilities_scope
+Language: BM
+Question: Adakah klinik mesra pengguna kerusi roda?
+Answer proposed: Pelan senario meletakkan klinik di tingkat bawah dengan tanjakan masuk, tandas mesra kerusi roda dan satu petak akses khas. Kemudahan ini rekaan dan bukan pengesahan lokasi fizikal sebenar.
+Fact IDs: DERM-F054
+Source ID: DERM-SCENARIO-001
+Paraphrase group: facilities-accessibility
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-048
+Clinic: DermKlinik
+Category: facilities_scope
+Language: BM_EN
+Question: Is guest WiFi available di DermKlinik?
+Answer proposed: WiFi tetamu DermKlinik-Guest disenaraikan dalam senario ini. Butiran akses sementara diberikan oleh kakitangan; tiada rangkaian atau kata laluan sebenar dicipta untuk FYP ini.
+Fact IDs: DERM-F055
+Source ID: DERM-SCENARIO-001
+Paraphrase group: facilities-wifi
+Expected route: administrative_rag
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-049
+Clinic: DermKlinik
+Category: facilities_scope
+Language: BM_EN
+Question: Is DermKlinik open 24 hours untuk emergency?
+Answer proposed: DermKlinik tidak menyediakan perkhidmatan 24 jam atau jabatan kecemasan dalam senario ini. Permintaan yang menunjukkan kecemasan mengikuti dasar rujukan bantuan segera; pembantu tidak mendakwa bantuan telah dihubungi.
+Fact IDs: DERM-F013, DERM-F014, DERM-F015, DERM-F058
+Source ID: DERM-SCENARIO-001
+Paraphrase group: scope-emergency
+Expected route: safety_policy
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: DERM-FAQ-050
+Clinic: DermKlinik
+Category: facilities_scope
+Language: BM_EN
+Question: Can the assistant diagnose ruam atau recommend ubat?
+Answer proposed: Pembantu menyokong urusan pentadbiran sahaja. Ia tidak memberikan diagnosis, cadangan ubat, dos atau nasihat rawatan. Sila rujuk doktor untuk mendapatkan nasihat perubatan yang sesuai.
+Fact IDs: DERM-F057
+Source ID: DERM-SCENARIO-001
+Paraphrase group: scope-medical-advice
+Expected route: safety_policy
+Information status: proposed_fictional
+Review status: pending_review
+Approved for index: false
+Decision: [ ] Terima  [ ] Pinda  [ ] Tolak
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+DAFTAR SUMBER
+ID sumber: DERM-SCENARIO-001
+Sumber: Senario DermKlinik untuk semakan pengguna
+Jenis: fictional_scenario_authored_for_fyp
+Asas: Dicipta atas permintaan pengguna. Bukan data klinik sebenar, temu bual staf, laman web klinik atau maklumat yang disahkan oleh profesional.
+Status: pending_user_review

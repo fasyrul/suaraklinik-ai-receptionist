@@ -1,0 +1,33 @@
+SUARAKLINIK — FYP PROTOTYPE 0.8.0 (VISKLINIK CLINIC SCENARIO)
+All clinic details, patient profiles, and appointments are fictional development data.
+Never enter real patient information or real IC numbers.
+
+QUICK START
+1. Open LM Studio: load qwen3-1.7b, reasoning Off, local server on port 1234.
+   (Optional for rule/source-fallback checks; needed for Qwen answer selection.)
+2. Double-click START_RECEPTIONIST.cmd in this folder.
+3. Open http://127.0.0.1:8766/ (defaults to #receptionist, Kaunter digital).
+   Other pages: #questions (Maklumat klinik), #appointments (Temu janji), #registration (Profil pesakit).
+4. In Kaunter digital:
+   - Click "Hubungi VisKlinik" for the simulated hands-free browser call (uses microphone + configured cloud TTS).
+   - Click "Mula dengan teks" for typed chat or reviewed voice input (record -> review -> Gunakan teks -> Hantar).
+   - In hands-free mode, appointment changes only commit when you speak the exact phrase:
+     "sahkan tempahan", "sahkan perubahan", or "sahkan pembatalan".
+5. For patient registration/lookup, use synthetic training ICs only (e.g. 000000-00-0001).
+   Never type or speak a full 12-digit IC inside chat/FAQ; give only the last 4 digits when asked.
+6. Open "Alat pembangunan" at the bottom to check RAG/LM Studio status and export CSV/TXT/JSON before refreshing.
+
+EDIT CLINIC DATA LATER
+- Read DERMKLINIK_EDIT_GUIDE.html.
+- Edit clinic_data.json, increase its version, save, then click "Bina semula indeks pengetahuan".
+- knowledge/VisKlinik_FAQ_50_Active.txt is generated automatically from clinic_data.json.
+
+DATABASES & CALENDAR
+- Active database: data/visklinik.sqlite3 (appointments + training patient profiles).
+- Legacy database: data/clinic.sqlite3 (preserved separately; do not delete).
+- Reviewed Selangor closure calendar: 29 October 2026 – 31 December 2027 (knowledge/selangor_closures.json).
+  Islamic holiday dates remain subject to official announcement; dates after 2027-12-31 are blocked.
+
+GUIDES
+- README.md: current 0.8.0 architecture, voice modes, and software test command.
+- RAG_GUIDE.html / VOICE_GUIDE.html / GUIDED_APPOINTMENTS.md / GUIDED_VOICE_GUIDE.md: milestone guides.

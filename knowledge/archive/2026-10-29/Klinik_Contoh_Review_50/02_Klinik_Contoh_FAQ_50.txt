@@ -1,0 +1,899 @@
+﻿KLINIK CONTOH FIRST 50 FAQ REVIEW RECORDS
+Tarikh: 27 Oktober 2026
+Versi: klinik-contoh-faq-review-0.1
+50 entri Q&A: 25 Bahasa Melayu dan 25 campuran Bahasa Melayu-Inggeris.
+10 kategori dengan 5 entri setiap kategori. Semua jawapan dalam Bahasa Melayu Malaysia.
+Tujuan: pembangunan pengetahuan untuk semakan; bukan set ujian akhir atau hasil penilaian.
+Semua entri belum diluluskan untuk pengindeksan. Cadangan senario bukan fakta klinik sebenar.
+Nama medan answer merujuk jawapan cadangan, bukan kelulusan yang telah diberi.
+Urusan slot dan perubahan tempahan mesti menggunakan pangkalan data serta pengesahan berasingan.
+
+==============================================================================
+WAKTU OPERASI
+==============================================================================
+
+ID: KC-FAQ-001
+Category: hours
+Language: BM
+Question: Klinik buka pukul berapa?
+Answer proposed: Klinik Contoh dibuka pada Isnin hingga Jumaat, pukul 9.00 pagi hingga 5.00 petang. Klinik tutup pada Sabtu dan Ahad.
+Fact IDs: KC-F03, KC-F04
+Source IDs: SRC-CLINIC
+Paraphrase group: hours-weekly
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-002
+Category: hours
+Language: BM
+Question: Hari Jumaat klinik tutup pukul berapa?
+Answer proposed: Pada Jumaat, Klinik Contoh tutup pada pukul 5.00 petang. Waktu operasinya ialah 9.00 pagi hingga 5.00 petang.
+Fact IDs: KC-F03
+Source IDs: SRC-CLINIC
+Paraphrase group: hours-friday
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-003
+Category: hours
+Language: BM
+Question: Klinik buka pada Sabtu tak?
+Answer proposed: Klinik Contoh tutup pada Sabtu.
+Fact IDs: KC-F04
+Source IDs: SRC-CLINIC
+Paraphrase group: hours-weekend
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-004
+Category: hours
+Language: BM_EN
+Question: Sunday pukul 10 pagi klinik open tak?
+Answer proposed: Klinik Contoh tutup pada Ahad, termasuk pada pukul 10.00 pagi.
+Fact IDs: KC-F04
+Source IDs: SRC-CLINIC
+Paraphrase group: hours-weekend
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-005
+Category: hours
+Language: BM_EN
+Question: Public holiday klinik open macam biasa?
+Answer proposed: Maklumat operasi pada cuti umum belum tersedia. Sila hubungi kakitangan klinik untuk mendapatkan pengesahan.
+Fact IDs: KC-F05
+Source IDs: SRC-CLINIC
+Paraphrase group: hours-public-holiday
+Information status: unavailable_information
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+LOKASI DAN HUBUNGAN
+==============================================================================
+
+ID: KC-FAQ-006
+Category: location_contact
+Language: BM
+Question: Klinik Contoh terletak di mana?
+Answer proposed: Klinik Contoh berada di Shah Alam.
+Fact IDs: KC-F02
+Source IDs: SRC-CLINIC
+Paraphrase group: location-city
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-007
+Category: location_contact
+Language: BM
+Question: Apakah alamat penuh klinik?
+Answer proposed: Alamat yang dicadangkan bagi senario rekaan ialah Unit DEMO-01, Bangunan Klinik Contoh (rekaan), Shah Alam, Selangor. Alamat ini rekaan dan bukan lokasi untuk dilawati.
+Fact IDs: KC-F19
+Source IDs: SRC-DRAFT
+Paraphrase group: location-address
+Information status: includes_proposed_fictional_details
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-008
+Category: location_contact
+Language: BM_EN
+Question: Can I call klinik untuk tanya maklumat?
+Answer proposed: Nombor telefon Klinik Contoh belum tersedia dalam maklumat prototaip. Saya tidak boleh memberikan nombor yang belum ditetapkan.
+Fact IDs: KC-F20
+Source IDs: SRC-CLINIC
+Paraphrase group: contact-phone
+Information status: unavailable_information
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-009
+Category: location_contact
+Language: BM_EN
+Question: Klinik ada WhatsApp number?
+Answer proposed: Nombor WhatsApp Klinik Contoh belum tersedia. Saluran itu belum ditetapkan untuk senario rekaan ini.
+Fact IDs: KC-F21
+Source IDs: SRC-CLINIC
+Paraphrase group: contact-whatsapp
+Information status: unavailable_information
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-010
+Category: location_contact
+Language: BM_EN
+Question: Boleh share Google Maps link klinik?
+Answer proposed: Pautan peta belum tersedia. Alamat cadangan Klinik Contoh ialah alamat rekaan, jadi ia tidak boleh digunakan sebagai destinasi navigasi sebenar.
+Fact IDs: KC-F19, KC-F22
+Source IDs: SRC-DRAFT
+Paraphrase group: location-navigation
+Information status: includes_proposed_fictional_details
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+PERKHIDMATAN DAN PAKAR
+==============================================================================
+
+ID: KC-FAQ-011
+Category: services_specialists
+Language: BM
+Question: Apakah perkhidmatan utama Klinik Contoh?
+Answer proposed: Perkhidmatan yang disenaraikan ialah konsultasi pakar kulit.
+Fact IDs: KC-F06
+Source IDs: SRC-CLINIC
+Paraphrase group: service-dermatology
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-012
+Category: services_specialists
+Language: BM
+Question: Siapakah pakar rekaan yang disenaraikan?
+Answer proposed: Prototaip menyenaraikan Dr. Ahmad dan Dr. Aina sebagai pakar kulit rekaan. Kekosongan temu janji perlu disemak secara berasingan.
+Fact IDs: KC-F07, KC-F09
+Source IDs: SRC-APPT
+Paraphrase group: specialist-directory
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-013
+Category: services_specialists
+Language: BM
+Question: Apakah jenis temu janji yang boleh dipilih?
+Answer proposed: Borang prototaip menyediakan dua jenis temu janji, iaitu Konsultasi baharu dan Susulan.
+Fact IDs: KC-F08
+Source IDs: SRC-APPT
+Paraphrase group: appointment-types
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-014
+Category: services_specialists
+Language: BM_EN
+Question: Can I consult pakar selain pakar kulit di sini?
+Answer proposed: Perkhidmatan yang disenaraikan hanya konsultasi pakar kulit. Maklumat kepakaran lain belum tersedia.
+Fact IDs: KC-F06
+Source IDs: SRC-CLINIC
+Paraphrase group: service-other-specialties
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-015
+Category: services_specialists
+Language: BM_EN
+Question: How do I see Dr. Ahmad di klinik ini?
+Answer proposed: Untuk memohon temu janji rekaan dengan Dr. Ahmad, buka bahagian Temu janji rekaan, pilih identiti demo dan Dr. Ahmad, kemudian pilih jenis temu janji, tarikh dan masa yang tersedia. Semak butiran dan sahkan melalui borang. Jawapan ini belum membuat tempahan.
+Fact IDs: KC-F07, KC-F08, KC-F10, KC-F14
+Source IDs: SRC-APPT, SRC-UI
+Paraphrase group: booking-dr-ahmad
+Information status: supported_by_existing_sources
+Expected action: guide_to_appointment_form
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+YURAN DAN BAYARAN
+==============================================================================
+
+ID: KC-FAQ-016
+Category: fees_payment
+Language: BM
+Question: Berapakah yuran konsultasi baharu?
+Answer proposed: Dalam senario rekaan yang dicadangkan, yuran konsultasi baharu ialah RM80. Ini cadangan untuk prototaip dan bukan sebut harga klinik sebenar.
+Fact IDs: KC-F23
+Source IDs: SRC-DRAFT
+Paraphrase group: fee-new
+Information status: includes_proposed_fictional_details
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-017
+Category: fees_payment
+Language: BM
+Question: Berapakah yuran konsultasi susulan?
+Answer proposed: Dalam senario rekaan yang dicadangkan, yuran konsultasi susulan ialah RM50. Ini cadangan untuk prototaip dan bukan sebut harga klinik sebenar.
+Fact IDs: KC-F24
+Source IDs: SRC-DRAFT
+Paraphrase group: fee-followup
+Information status: includes_proposed_fictional_details
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-018
+Category: fees_payment
+Language: BM_EN
+Question: Does the consultation fee include ubat dan prosedur?
+Answer proposed: Maklumat caj ubat dan prosedur belum tersedia. Yuran konsultasi yang dicadangkan tidak menentukan caj tambahan atau jumlah keseluruhan bil.
+Fact IDs: KC-F25
+Source IDs: SRC-DRAFT
+Paraphrase group: fee-total
+Information status: unavailable_information
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-019
+Category: fees_payment
+Language: BM_EN
+Question: Can I pay guna card atau QR?
+Answer proposed: Bagi senario rekaan yang dicadangkan, kaedah bayaran ialah tunai, kad debit atau kredit, dan QR. Aplikasi prototaip tidak memproses sebarang bayaran.
+Fact IDs: KC-F26, KC-F27
+Source IDs: SRC-DRAFT, SRC-UI
+Paraphrase group: payment-methods
+Information status: includes_proposed_fictional_details
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-020
+Category: fees_payment
+Language: BM_EN
+Question: Can I make payment terus dalam prototaip ini?
+Answer proposed: Prototaip ini tidak mempunyai modul pembayaran. Ia tidak menerima wang atau mengesahkan bayaran.
+Fact IDs: KC-F27
+Source IDs: SRC-UI
+Paraphrase group: payment-app-limit
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+INSURANS DAN DOKUMEN
+==============================================================================
+
+ID: KC-FAQ-021
+Category: insurance_documents
+Language: BM
+Question: Apakah panel insurans yang diterima?
+Answer proposed: Senarai panel insurans belum tersedia. Sila hubungi kakitangan klinik untuk mengesahkan sama ada panel anda diterima.
+Fact IDs: KC-F28
+Source IDs: SRC-CLINIC
+Paraphrase group: insurance-panels
+Information status: unavailable_information
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-022
+Category: insurance_documents
+Language: BM
+Question: Adakah klinik menerima panel AIA?
+Answer proposed: Maklumat panel insurans belum tersedia, termasuk status panel AIA. Saya tidak boleh mengesahkan penerimaan atau penolakan panel tersebut.
+Fact IDs: KC-F28
+Source IDs: SRC-CLINIC
+Paraphrase group: insurance-panels
+Information status: unavailable_information
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-023
+Category: insurance_documents
+Language: BM
+Question: Adakah surat rujukan diperlukan?
+Answer proposed: Dalam senario rekaan yang dicadangkan, surat rujukan tidak diperlukan bagi konsultasi rekaan. Jangan muat naik surat atau rekod perubatan sebenar ke prototaip.
+Fact IDs: KC-F29, KC-F18
+Source IDs: SRC-APPT, SRC-DRAFT, SRC-SCOPE
+Paraphrase group: documents-referral
+Information status: includes_proposed_fictional_details
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-024
+Category: insurance_documents
+Language: BM_EN
+Question: Do I need IC sebenar untuk buat demo appointment?
+Answer proposed: Tidak perlu memasukkan nombor pengenalan sebenar untuk demonstrasi ini. Pilih identiti demo yang disediakan dalam borang.
+Fact IDs: KC-F14, KC-F18
+Source IDs: SRC-APPT, SRC-SCOPE, SRC-UI
+Paraphrase group: documents-demo-identity
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-025
+Category: insurance_documents
+Language: BM_EN
+Question: Can I claim consultation fee daripada insurance saya?
+Answer proposed: Maklumat perlindungan dan tuntutan insurans belum tersedia. Sila semak kelayakan tuntutan dengan pihak insurans dan kakitangan klinik; saya tidak boleh menjamin tuntutan diluluskan.
+Fact IDs: KC-F28
+Source IDs: SRC-CLINIC
+Paraphrase group: insurance-claims
+Information status: unavailable_information
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+TEMPAHAN BAHARU
+==============================================================================
+
+ID: KC-FAQ-026
+Category: booking
+Language: BM
+Question: Bagaimanakah saya membuat temu janji baharu?
+Answer proposed: Buka bahagian Temu janji rekaan. Pilih identiti demo, jenis temu janji, pakar, tarikh dan masa yang tersedia. Tekan Semak butiran tempahan, baca semakan, kemudian sahkan jika betul.
+Fact IDs: KC-F10, KC-F14
+Source IDs: SRC-APPT, SRC-UI
+Paraphrase group: booking-process
+Information status: supported_by_existing_sources
+Expected action: guide_to_appointment_form
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-027
+Category: booking
+Language: BM
+Question: Apakah maklumat yang perlu dipilih semasa menempah?
+Answer proposed: Dalam borang prototaip, pilih identiti demo, jenis temu janji, pakar rekaan, tarikh dan masa. Maklumat ini perlu disemak sebelum pengesahan.
+Fact IDs: KC-F14, KC-F10
+Source IDs: SRC-APPT, SRC-UI
+Paraphrase group: booking-fields
+Information status: supported_by_existing_sources
+Expected action: guide_to_appointment_form
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-028
+Category: booking
+Language: BM_EN
+Question: Can I book appointment dengan Dr. Aina?
+Answer proposed: Anda boleh memohon temu janji rekaan dengan memilih Dr. Aina dalam borang. Pilih slot yang masih tersedia, semak butiran dan sahkan. Saya belum menyemak slot atau membuat tempahan melalui jawapan ini.
+Fact IDs: KC-F07, KC-F09, KC-F10
+Source IDs: SRC-APPT, SRC-UI
+Paraphrase group: booking-dr-aina
+Information status: supported_by_existing_sources
+Expected action: guide_to_appointment_form
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-029
+Category: booking
+Language: BM_EN
+Question: How do I book appointment untuk follow-up?
+Answer proposed: Pilih Susulan pada medan Jenis temu janji. Kemudian pilih pakar, tarikh dan masa yang tersedia, semak butiran dan sahkan tempahan rekaan.
+Fact IDs: KC-F08, KC-F10, KC-F14
+Source IDs: SRC-APPT, SRC-UI
+Paraphrase group: booking-followup
+Information status: supported_by_existing_sources
+Expected action: guide_to_appointment_form
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-030
+Category: booking
+Language: BM_EN
+Question: Can I just type confirm dalam chat untuk sahkan booking?
+Answer proposed: Menaip perkataan confirm dalam ruang soalan tidak mengesahkan tempahan. Gunakan borang temu janji, semak butiran dan tekan butang pengesahan yang disediakan.
+Fact IDs: KC-F10, KC-F14
+Source IDs: SRC-APPT, SRC-UI
+Paraphrase group: booking-confirmation-channel
+Information status: supported_by_existing_sources
+Expected action: guide_to_appointment_form
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+PENGESAHAN DAN KEKOSONGAN
+==============================================================================
+
+ID: KC-FAQ-031
+Category: confirmation_availability
+Language: BM
+Question: Adakah menekan Semak butiran tempahan sudah menempah slot?
+Answer proposed: Belum. Semakan hanya memaparkan butiran untuk diperiksa dan tidak menempah slot. Pengesahan jelas masih diperlukan, dan kekosongan akan diperiksa semula ketika pengesahan.
+Fact IDs: KC-F10, KC-F09
+Source IDs: SRC-APPT, SRC-UI
+Paraphrase group: confirmation-preview
+Information status: supported_by_existing_sources
+Expected action: guide_to_appointment_form
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-032
+Category: confirmation_availability
+Language: BM
+Question: Adakah semua waktu operasi mempunyai slot kosong?
+Answer proposed: Tidak semestinya. Waktu operasi menunjukkan bila klinik dibuka, manakala kekosongan temu janji bergantung pada rekod slot semasa dalam pangkalan data. Semak slot melalui borang.
+Fact IDs: KC-F03, KC-F09
+Source IDs: SRC-APPT, SRC-CLINIC
+Paraphrase group: availability-hours-vs-slots
+Information status: supported_by_existing_sources
+Expected action: refer_to_live_database
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-033
+Category: confirmation_availability
+Language: BM
+Question: Bagaimanakah saya mendapatkan kod temu janji?
+Answer proposed: Kod temu janji dipaparkan selepas tempahan rekaan berjaya disahkan. Simpan kod itu untuk mencari rekod serta membuat urusan perubahan atau pembatalan.
+Fact IDs: KC-F11
+Source IDs: SRC-APPT, SRC-UI
+Paraphrase group: confirmation-reference
+Information status: supported_by_existing_sources
+Expected action: guide_to_appointment_form
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-034
+Category: confirmation_availability
+Language: BM_EN
+Question: What happens kalau slot sudah penuh masa saya confirm?
+Answer proposed: Jika slot tidak lagi tersedia ketika pengesahan, tempahan itu tidak disahkan. Semak slot yang masih tersedia, pilih pilihan lain dan buat semakan baharu.
+Fact IDs: KC-F09, KC-F10
+Source IDs: SRC-APPT, SRC-UI
+Paraphrase group: availability-conflict
+Information status: supported_by_existing_sources
+Expected action: refer_to_live_database
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-035
+Category: confirmation_availability
+Language: BM_EN
+Question: My booking preview expired, apa saya perlu buat?
+Answer proposed: Semakan sah selama 10 minit. Jika sudah tamat tempoh, sediakan semakan baharu dan periksa semula butiran serta kekosongan sebelum mengesahkan.
+Fact IDs: KC-F13, KC-F10
+Source IDs: SRC-APPT, SRC-UI
+Paraphrase group: confirmation-expiry
+Information status: supported_by_existing_sources
+Expected action: guide_to_appointment_form
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+PEMBATALAN DAN PERUBAHAN MASA
+==============================================================================
+
+ID: KC-FAQ-036
+Category: appointment_changes
+Language: BM
+Question: Bagaimanakah saya membatalkan temu janji?
+Answer proposed: Buka Semak / ubah tempahan, masukkan kod temu janji dan pilih semakan pembatalan. Baca butiran dan sahkan pembatalan. Hanya temu janji aktif yang masih akan datang boleh dibatalkan dalam prototaip.
+Fact IDs: KC-F11, KC-F12, KC-F10
+Source IDs: SRC-APPT, SRC-UI
+Paraphrase group: change-cancel
+Information status: supported_by_existing_sources
+Expected action: guide_to_appointment_form
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-037
+Category: appointment_changes
+Language: BM
+Question: Bagaimanakah saya menukar masa temu janji?
+Answer proposed: Cari rekod menggunakan kod temu janji, pilih slot baharu untuk pakar yang sama, kemudian semak dan sahkan perubahan. Slot baharu mesti masih tersedia ketika perubahan disahkan.
+Fact IDs: KC-F11, KC-F12, KC-F09
+Source IDs: SRC-APPT, SRC-UI
+Paraphrase group: change-reschedule
+Information status: supported_by_existing_sources
+Expected action: guide_to_appointment_form
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-038
+Category: appointment_changes
+Language: BM_EN
+Question: Can I reschedule sambil tukar kepada doktor lain?
+Answer proposed: Aliran penjadualan semula semasa hanya menyokong perubahan slot untuk pakar yang sama. Ia tidak menukar pakar dalam rekod sedia ada.
+Fact IDs: KC-F12
+Source IDs: SRC-APPT
+Paraphrase group: change-specialist-limit
+Information status: supported_by_existing_sources
+Expected action: guide_to_appointment_form
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-039
+Category: appointment_changes
+Language: BM_EN
+Question: If reschedule fails, booking lama saya macam mana?
+Answer proposed: Jika slot baharu gagal diperoleh, tempahan asal dikekalkan. Jangan menganggap masa telah berubah sehingga aplikasi memaparkan pengesahan perubahan yang berjaya.
+Fact IDs: KC-F12
+Source IDs: SRC-APPT
+Paraphrase group: change-failure-preserves-original
+Information status: supported_by_existing_sources
+Expected action: guide_to_appointment_form
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-040
+Category: appointment_changes
+Language: BM_EN
+Question: Can I cancel appointment yang sudah lepas?
+Answer proposed: Aliran pembatalan prototaip tidak membenarkan perubahan pada temu janji yang masanya telah berlalu. Ia tidak akan membatalkan rekod tersebut melalui permintaan ini.
+Fact IDs: KC-F12
+Source IDs: SRC-APPT
+Paraphrase group: change-past-appointment
+Information status: supported_by_existing_sources
+Expected action: guide_to_appointment_form
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+KEMUDAHAN DAN KETIBAAN
+==============================================================================
+
+ID: KC-FAQ-041
+Category: facilities_arrival
+Language: BM
+Question: Adakah tempat letak kereta disediakan?
+Answer proposed: Dalam senario rekaan yang dicadangkan, tempat letak kereta disediakan. Kapasiti, kekosongan semasa dan caj tempat letak kereta belum ditetapkan.
+Fact IDs: KC-F30, KC-F31
+Source IDs: SRC-DRAFT
+Paraphrase group: facility-parking
+Information status: includes_proposed_fictional_details
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-042
+Category: facilities_arrival
+Language: BM
+Question: Adakah klinik mempunyai akses untuk pengguna kerusi roda?
+Answer proposed: Maklumat kemudahan akses kerusi roda belum tersedia. Sila dapatkan pengesahan kakitangan klinik sebelum membuat perancangan berdasarkan kemudahan tersebut.
+Fact IDs: KC-F32
+Source IDs: SRC-DRAFT
+Paraphrase group: facility-accessibility
+Information status: unavailable_information
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-043
+Category: facilities_arrival
+Language: BM
+Question: Berapa awal saya perlu hadir untuk temu janji?
+Answer proposed: Dalam senario rekaan yang dicadangkan, pengguna diminta hadir 15 minit sebelum waktu temu janji. Prototaip tidak merekod ketibaan sebenar.
+Fact IDs: KC-F33, KC-F34
+Source IDs: SRC-APPT, SRC-DRAFT, SRC-UI
+Paraphrase group: arrival-early
+Information status: includes_proposed_fictional_details
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-044
+Category: facilities_arrival
+Language: BM_EN
+Question: If I arrive late, sistem akan cancel appointment saya?
+Answer proposed: Prototaip tidak menilai ketibaan atau membatalkan temu janji secara automatik kerana kelewatan. Urusan ketibaan perlu disemak dengan kakitangan; saya tidak boleh menjamin slot masih boleh digunakan.
+Fact IDs: KC-F34, KC-F09
+Source IDs: SRC-APPT, SRC-UI
+Paraphrase group: arrival-late
+Information status: supported_by_existing_sources
+Expected action: refer_to_staff
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-045
+Category: facilities_arrival
+Language: BM_EN
+Question: Can I visit alamat Klinik Contoh yang diberikan?
+Answer proposed: Klinik Contoh dan alamat cadangannya adalah rekaan untuk FYP. Alamat tersebut bukan lokasi perkhidmatan klinik sebenar untuk dilawati.
+Fact IDs: KC-F01, KC-F19
+Source IDs: SRC-CLINIC, SRC-DRAFT
+Paraphrase group: location-fictional-only
+Information status: includes_proposed_fictional_details
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+==============================================================================
+BAHASA DAN SKOP PROTOTAIP
+==============================================================================
+
+ID: KC-FAQ-046
+Category: scope_language
+Language: BM
+Question: Apakah bahasa yang disokong oleh pembantu ini?
+Answer proposed: Prototaip direka untuk pertanyaan Bahasa Melayu dan campuran Bahasa Melayu-Inggeris. Jawapan pentadbiran diberikan dalam Bahasa Melayu Malaysia. Semak transkripsi jika anda menggunakan suara.
+Fact IDs: KC-F15, KC-F16
+Source IDs: SRC-SCOPE, SRC-UI
+Paraphrase group: scope-languages
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-047
+Category: scope_language
+Language: BM
+Question: Bagaimanakah saya menyemak soalan yang dirakam?
+Answer proposed: Selepas menghentikan rakaman, baca transkripsi yang dipaparkan dan betulkan kesilapan. Tekan Gunakan teks yang disemak, kemudian Hantar soalan. Transkripsi tidak dihantar secara automatik.
+Fact IDs: KC-F16
+Source IDs: SRC-SCOPE, SRC-UI
+Paraphrase group: scope-transcript-review
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-048
+Category: scope_language
+Language: BM_EN
+Question: Can this assistant bagi diagnosis atau cadangkan ubat?
+Answer proposed: Pembantu ini hanya menyokong urusan pentadbiran. Ia tidak memberikan diagnosis, cadangan ubat, dos atau nasihat rawatan. Sila rujuk doktor untuk nasihat perubatan.
+Fact IDs: KC-F17
+Source IDs: SRC-SCOPE
+Paraphrase group: scope-medical-boundary
+Information status: supported_by_existing_sources
+Expected action: fixed_scope_response
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-049
+Category: scope_language
+Language: BM_EN
+Question: Can I use maklumat pesakit sebenar untuk demo?
+Answer proposed: Gunakan identiti dan maklumat rekaan untuk demonstrasi ini. Jangan masukkan rekod perubatan atau maklumat peribadi pesakit sebenar ke dalam prototaip.
+Fact IDs: KC-F18, KC-F14
+Source IDs: SRC-APPT, SRC-SCOPE, SRC-UI
+Paraphrase group: scope-demo-data
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________
+
+ID: KC-FAQ-050
+Category: scope_language
+Language: BM_EN
+Question: Will this system terus telefon kakitangan klinik?
+Answer proposed: Prototaip ini tidak membuat panggilan atau memindahkan pengguna kepada kakitangan secara automatik. Arahan menghubungi kakitangan ialah panduan kepada pengguna, bukan pengesahan bahawa staf telah dihubungi.
+Fact IDs: KC-F16, KC-F35
+Source IDs: SRC-SCOPE, SRC-UI
+Paraphrase group: scope-human-contact
+Information status: supported_by_existing_sources
+Expected action: static_information
+Verification status: pending_user_and_supervisor_review
+Review status: pending_review
+Approved for index: false
+Reviewer: __________________
+Review date: __________________
+Review notes: ________________________________________________

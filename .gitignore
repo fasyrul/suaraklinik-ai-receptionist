@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+models/
+exports/
+*.sqlite3*
+data/rag_index/
+.env
+.env.*
+runtime-python.local

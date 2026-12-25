@@ -1,0 +1,404 @@
+﻿DERMKLINIK APPROVED DEVELOPMENT FAQ
+Scenario version: dermklinik-1.0
+Fictional FYP data accepted by the user; no supervisor or real-clinic verification is implied.
+Generated from clinic_data.json. Edit the master and rebuild; do not edit this generated TXT.
+
+ID: DERM-FAQ-001
+Language: BM
+Question: DermKlinik buka pukul berapa?
+Answer: Pada Isnin hingga Jumaat, klinik dibuka dari pukul 9.00 pagi hingga 5.00 petang. Pada Sabtu, klinik dibuka dari pukul 9.00 pagi hingga 1.00 tengah hari. Klinik tutup pada Ahad. Klinik ditutup pada Ahad dan cuti umum yang direkodkan dalam kalendar Selangor. Jadual mingguan tidak mengatasi penutupan cuti umum.
+Fact IDs: DERM-F013, DERM-F014, DERM-F015
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-002
+Language: BM
+Question: DermKlinik buka pada hari Sabtu?
+Answer: Jadual Sabtu ialah 9.00 pagi hingga 1.00 tengah hari, tertakluk pada penutupan cuti umum. Kekosongan konsultasi perlu disemak mengikut pakar.
+Fact IDs: DERM-F014, DERM-F015, DERM-F026
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-003
+Language: BM
+Question: Adakah DermKlinik dibuka pada Ahad?
+Answer: Jadual Ahad: tutup.
+Fact IDs: DERM-F015
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-004
+Language: BM_EN
+Question: Public holiday DermKlinik open macam biasa?
+Answer: Klinik ditutup pada Ahad dan cuti umum yang direkodkan dalam kalendar Selangor. Jadual mingguan tidak mengatasi penutupan cuti umum.
+Fact IDs: DERM-F015, DERM-F026
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-005
+Language: BM_EN
+Question: Can I get consultation pukul 1.30 petang hari bekerja?
+Answer: Tiada sesi konsultasi pada 1.00 tengah hari hingga 2.00 petang pada hari bekerja kerana waktu rehat. Sila semak slot lain yang tersedia.
+Fact IDs: DERM-F016, DERM-F026
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-006
+Language: BM
+Question: DermKlinik terletak di mana?
+Answer: Lokasi yang disenaraikan untuk DermKlinik ialah Shah Alam, Selangor. Alamat untuk lawatan tidak tersedia melalui kaunter ini.
+Fact IDs: DERM-F005, DERM-F003
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-007
+Language: BM
+Question: Apakah alamat penuh DermKlinik?
+Answer: Alamat untuk lawatan tidak tersedia melalui kaunter ini.
+Fact IDs: DERM-F006
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-008
+Language: BM_EN
+Question: Can I call nombor telefon DermKlinik?
+Answer: Nombor telefon klinik tidak tersedia melalui kaunter ini. Untuk urusan temu janji, gunakan bahagian Temu janji.
+Fact IDs: DERM-F007, DERM-F060
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-009
+Language: BM_EN
+Question: Boleh share WhatsApp number DermKlinik?
+Answer: WhatsApp tidak tersedia melalui kaunter ini. Untuk urusan temu janji, gunakan bahagian Temu janji.
+Fact IDs: DERM-F008, DERM-F039, DERM-F060
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-010
+Language: BM_EN
+Question: What is the email dan website DermKlinik?
+Answer: Tiada e-mel atau laman web yang boleh dihubungi melalui kaunter ini.
+Fact IDs: DERM-F009, DERM-F010
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-011
+Language: BM
+Question: Apakah perkhidmatan utama DermKlinik?
+Answer: Perkhidmatan utama ialah konsultasi pakar kulit bagi kulit, rambut dan kuku. Penilaian keadaan dilakukan oleh doktor.
+Fact IDs: DERM-F017, DERM-F057
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-012
+Language: BM
+Question: Bolehkah saya memohon konsultasi untuk jerawat atau ekzema?
+Answer: Permohonan konsultasi untuk jerawat, ekzema, psoriasis serta masalah rambut atau kuku termasuk dalam skop perkhidmatan. Diagnosis dan rawatan ditentukan oleh doktor.
+Fact IDs: DERM-F018, DERM-F057
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-013
+Language: BM
+Question: Adakah prosedur seperti biopsi kulit atau krioterapi disediakan?
+Answer: Penilaian untuk biopsi kulit kecil, krioterapi dan ujian tampalan. Kesesuaian, persediaan, harga dan tarikh prosedur ditentukan oleh doktor; borang konsultasi tidak menjadualkan prosedur secara automatik.
+Fact IDs: DERM-F019
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-014
+Language: BM_EN
+Question: Does DermKlinik offer Botox, filler atau cosmetic laser?
+Answer: Tiada Botox, filler atau laser kosmetik di DermKlinik.
+Fact IDs: DERM-F020
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-015
+Language: BM_EN
+Question: Can I get keputusan ujian saya melalui assistant ini?
+Answer: Keputusan ujian diterangkan oleh doktor selepas pengesahan identiti melalui urusan klinik. Pembantu pentadbiran tidak mentafsir atau mendedahkan keputusan perubatan.
+Fact IDs: DERM-F021, DERM-F057
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-016
+Language: BM
+Question: Siapakah pakar kulit yang disenaraikan di DermKlinik?
+Answer: Pakar kulit yang disenaraikan: Dr. Nadia Farhana dan Dr. Amir Hakim. Senarai ini tidak mengesahkan kekosongan slot.
+Fact IDs: DERM-F022, DERM-F024, DERM-F026
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-017
+Language: BM
+Question: Bilakah sesi konsultasi Dr. Nadia Farhana?
+Answer: Jadual mingguan Dr. Nadia: Isnin, Rabu, Jumaat: 9.00 pagi hingga 1.00 tengah hari serta 2.00 petang hingga 5.00 petang. Penutupan cuti umum dan kekosongan perlu disemak berasingan.
+Fact IDs: DERM-F023, DERM-F015, DERM-F026
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-018
+Language: BM_EN
+Question: Is Dr. Amir available hari Sabtu?
+Answer: Jadual mingguan Dr. Amir: Selasa, Khamis: 9.00 pagi hingga 1.00 tengah hari serta 2.00 petang hingga 5.00 petang. Sabtu: 9.00 pagi hingga 1.00 tengah hari. Kekosongan slot sebenar perlu disemak dalam sistem temu janji.
+Fact IDs: DERM-F025, DERM-F015, DERM-F026
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-019
+Language: BM_EN
+Question: Can I choose doktor tertentu masa booking?
+Answer: Pilih pakar yang dikehendaki pada borang dan semak slot yang tersedia bagi pakar tersebut. Pilihan doktor sahaja belum mengesahkan tempahan.
+Fact IDs: DERM-F022, DERM-F024, DERM-F040, DERM-F044
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-020
+Language: BM_EN
+Question: Which doctor ada slot kosong hari ini?
+Answer: Kekosongan perlu disemak daripada rekod temu janji semasa. Jadual mingguan sahaja tidak mengesahkan doktor atau slot masih tersedia. Gunakan borang temu janji untuk semakan.
+Fact IDs: DERM-F026
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-021
+Language: BM
+Question: Berapakah yuran konsultasi baharu dan susulan?
+Answer: Yuran konsultasi baharu ialah RM150; susulan RM100. Caj ubat, prosedur atau ujian tidak termasuk dalam yuran konsultasi.
+Fact IDs: DERM-F027, DERM-F028, DERM-F029
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-022
+Language: BM
+Question: Adakah yuran konsultasi termasuk ubat dan prosedur?
+Answer: Yuran konsultasi tidak termasuk ubat, prosedur atau ujian. Caj item tersebut ditentukan selepas penilaian doktor dan dimaklumkan sebelum urusan berkaitan dipersetujui. Jumlah bil tidak boleh direka oleh pembantu.
+Fact IDs: DERM-F029
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-023
+Language: BM
+Question: Apakah kaedah bayaran yang diterima?
+Answer: Kaedah bayaran yang disenaraikan: tunai, kad debit, kad kredit, QR. Kaunter digital tidak menerima pembayaran.
+Fact IDs: DERM-F031, DERM-F033
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-024
+Language: BM_EN
+Question: Do I need to pay deposit sebelum confirm appointment?
+Answer: Tiada deposit diperlukan untuk tempahan konsultasi. Bayaran urusan klinik dibuat di kaunter selepas konsultasi; permohonan bayaran atau pertikaian bil dirujuk kepada kakitangan. Prototaip tidak menerima bayaran sebenar.
+Fact IDs: DERM-F032, DERM-F033
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-025
+Language: BM_EN
+Question: Is there a student discount atau harga khas warga emas?
+Answer: Tiada diskaun pelajar, warga emas atau pakej promosi. Yuran konsultasi tidak berubah mengikut umur.
+Fact IDs: DERM-F030, DERM-F027, DERM-F028
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-026
+Language: BM
+Question: Apakah panel yang disenaraikan oleh DermKlinik?
+Answer: Panel yang disenaraikan: DermCare Corporate Demo, SihatPlus Panel Demo. Kakitangan perlu menyemak keahlian, surat jaminan jika diperlukan dan skop perlindungan; senarai panel tidak menjamin semua caj dilindungi.
+Fact IDs: DERM-F034, DERM-F035
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-027
+Language: BM
+Question: Adakah surat rujukan diperlukan untuk konsultasi?
+Answer: Surat rujukan tidak diwajibkan untuk memohon konsultasi. Bawa surat rujukan jika ada.
+Fact IDs: DERM-F037, DERM-F038
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-028
+Language: BM_EN
+Question: Does DermKlinik accept panel AIA atau Prudential?
+Answer: Panel selain yang disenaraikan belum disahkan. Jangan menganggap penerimaan, penolakan atau perlindungan sesuatu panel tanpa semakan kakitangan.
+Fact IDs: DERM-F034, DERM-F035
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-029
+Language: BM_EN
+Question: Do I need a guarantee letter kalau guna panel?
+Answer: Surat jaminan diperlukan jika skim panel menetapkannya. Kakitangan perlu menyemak keahlian, surat jaminan jika diperlukan dan skop perlindungan; senarai panel tidak menjamin semua caj dilindungi.
+Fact IDs: DERM-F035
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-030
+Language: BM_EN
+Question: Can I pay first dan claim dengan insurance sendiri?
+Answer: Bayaran sendiri tersedia. Kelayakan bayaran balik daripada mana-mana insurans bergantung pada polisi pengguna dan tidak dijamin oleh DermKlinik.
+Fact IDs: DERM-F036
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-031
+Language: BM
+Question: Bagaimanakah saya memohon temu janji dengan Dr. Nadia?
+Answer: Untuk memohon temu janji dengan Dr. Nadia, pilih profil pesakit, Dr. Nadia, jenis konsultasi, tarikh dan masa yang tersedia. Semak butiran dan sahkan melalui borang. Jawapan ini belum membuat tempahan.
+Fact IDs: DERM-F022, DERM-F039, DERM-F040, DERM-F044
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-032
+Language: BM
+Question: Apakah maklumat yang diperlukan untuk tempahan?
+Answer: Pilih profil pesakit, pakar, jenis konsultasi baharu atau susulan, tarikh dan masa. Semak semua butiran sebelum pengesahan.
+Fact IDs: DERM-F040, DERM-F060
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-033
+Language: BM
+Question: Berapa lama lebih awal saya boleh menempah dan apakah selang slot?
+Answer: Slot boleh dicari sehingga 30 hari ke hadapan, dengan selang perancangan 30 minit. Waktu yang ditawarkan mengikuti sesi pakar, waktu operasi, cuti dan kekosongan semasa.
+Fact IDs: DERM-F041, DERM-F042, DERM-F026
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-034
+Language: BM_EN
+Question: Can I walk in tanpa appointment?
+Answer: Kakitangan boleh menilai permintaan walk in mengikut kekosongan. Tiada jaminan konsultasi pada hari yang sama. Jawapan ini tidak membuat tempahan.
+Fact IDs: DERM-F043, DERM-F044
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-035
+Language: BM_EN
+Question: Is my slot confirmed selepas tekan preview booking?
+Answer: Semakan hanya memaparkan butiran. Pengesahan jelas masih diperlukan dan kekosongan diperiksa semula. Kod temu janji hanya diberikan selepas penyimpanan berjaya. Semakan sah selama 10 minit.
+Fact IDs: DERM-F044, DERM-F045
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-036
+Language: BM
+Question: Bagaimanakah saya membatalkan temu janji?
+Answer: Cari temu janji menggunakan kod rujukan, semak butiran pembatalan dan sahkan melalui borang. Aliran ini hanya untuk temu janji aktif yang masih akan datang.
+Fact IDs: DERM-F046, DERM-F044
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-037
+Language: BM
+Question: Bagaimanakah saya menukar tarikh atau masa temu janji?
+Answer: Cari rekod menggunakan kod rujukan, pilih slot baharu untuk pakar yang sama, semak dan sahkan. Pertukaran pakar perlu dirujuk kepada kakitangan.
+Fact IDs: DERM-F047, DERM-F044
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-038
+Language: BM_EN
+Question: What happens kalau saya lewat lebih 15 minit?
+Answer: Jika lewat lebih daripada 15 minit, kakitangan menyemak sama ada slot masih boleh digunakan atau perlu diganti. Pembantu tidak membatalkan secara automatik dan tidak menjamin konsultasi masih boleh diteruskan.
+Fact IDs: DERM-F051
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-039
+Language: BM_EN
+Question: Is there a fee kalau cancel atau reschedule appointment?
+Answer: Tiada caj pembatalan atau penjadualan semula konsultasi.
+Fact IDs: DERM-F049
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-040
+Language: BM_EN
+Question: If the new slot is taken masa reschedule, booking asal saya macam mana?
+Answer: Jika slot baharu gagal diperoleh, tempahan asal dikekalkan. Masa hanya berubah selepas pengesahan perubahan berjaya disimpan.
+Fact IDs: DERM-F048, DERM-F044
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-041
+Language: BM
+Question: Berapa awal saya perlu hadir?
+Answer: Hadir 15 minit sebelum waktu temu janji.
+Fact IDs: DERM-F050
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-042
+Language: BM
+Question: Apakah dokumen yang perlu disediakan untuk lawatan?
+Answer: Pengenalan diri, kod temu janji serta dokumen panel atau surat rujukan jika berkaitan. Jangan muat naik dokumen peribadi ke kaunter ini.
+Fact IDs: DERM-F038, DERM-F060
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-043
+Language: BM
+Question: Bolehkah pengguna bawah 18 tahun datang sendiri?
+Answer: Pengguna bawah 18 tahun ditemani ibu bapa atau penjaga mengikut dasar klinik.
+Fact IDs: DERM-F052
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-044
+Language: BM_EN
+Question: Do I need to fast atau stop ubat sebelum consultation?
+Answer: Pembantu tidak mengarahkan pengguna berpuasa, menghentikan ubat atau membuat persediaan prosedur. Arahan khusus, jika perlu, datang daripada doktor melalui urusan klinik.
+Fact IDs: DERM-F059, DERM-F057
+Runtime policy: runtime_safety
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-045
+Language: BM_EN
+Question: Can I explain masalah saya in Malay and English?
+Answer: Anda boleh bertanya dalam Bahasa Melayu, Inggeris atau gabungan kedua-duanya. Kaunter ini menjawab dalam Bahasa Melayu.
+Fact IDs: DERM-F056, DERM-F057
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-046
+Language: BM
+Question: Adakah tempat letak kereta disediakan dan berapakah cajnya?
+Answer: Terdapat 10 petak parkir, termasuk satu petak akses khas. Dua jam pertama percuma; selepas itu RM2 sejam. Kekosongan parking semasa tidak dijamin.
+Fact IDs: DERM-F053
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-047
+Language: BM
+Question: Adakah klinik mesra pengguna kerusi roda?
+Answer: Kemudahan akses yang disenaraikan termasuk tanjakan masuk di tingkat bawah, tandas mesra kerusi roda dan satu petak akses khas.
+Fact IDs: DERM-F054
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-048
+Language: BM_EN
+Question: Is guest WiFi available di DermKlinik?
+Answer: WiFi tetamu disenaraikan sebagai DermKlinik-Guest. Tanya kakitangan untuk menyemak akses.
+Fact IDs: DERM-F055
+Runtime policy: administrative_faq
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-049
+Language: BM_EN
+Question: Is DermKlinik open 24 hours untuk emergency?
+Answer: DermKlinik tidak menyediakan jabatan kecemasan atau perkhidmatan 24 jam.
+Fact IDs: DERM-F013, DERM-F014, DERM-F015, DERM-F058
+Runtime policy: runtime_safety
+Source: clinic_data.json (dermklinik-1.0)
+
+ID: DERM-FAQ-050
+Language: BM_EN
+Question: Can the assistant diagnose ruam atau recommend ubat?
+Answer: Pembantu menyokong pentadbiran sahaja. Tiada diagnosis, pemilihan ubat, dos, nasihat rawatan atau tafsiran keputusan ujian.
+Fact IDs: DERM-F057
+Runtime policy: runtime_safety
+Source: clinic_data.json (dermklinik-1.0)

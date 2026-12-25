@@ -1,0 +1,539 @@
+{
+  "version": "klinik-contoh-faq-review-0.1",
+  "date": "2026-10-27",
+  "fictional": true,
+  "review_status": "pending_review",
+  "sources": {
+    "SRC-CLINIC": {
+      "name": "Maklumat klinik rekaan sedia ada",
+      "file": "clinic_data.json",
+      "kind": "existing_fictional_fixture",
+      "detail": "clinic-example-1.1; waktu, lokasi bandar, perkhidmatan dan medan yang belum tersedia."
+    },
+    "SRC-APPT": {
+      "name": "Pelaksanaan temu janji rekaan",
+      "file": "appointments.py",
+      "kind": "existing_implementation",
+      "detail": "initialise, catalog, preview_action, check_slot, confirm_action dan future_slot. Nama doktor ialah nama rekaan."
+    },
+    "SRC-UI": {
+      "name": "Antara muka prototaip sedia ada",
+      "file": "static/index.html; static/appointments.js; static/voice.js",
+      "kind": "existing_implementation",
+      "detail": "Borang temu janji, pilihan identiti demo, rakaman, semakan transkripsi dan pengesahan."
+    },
+    "SRC-SCOPE": {
+      "name": "Skop proposal dan batasan prototaip",
+      "file": "FYP_Revised_Proposal_Complete_Draft.docx; engine.py; app.py",
+      "kind": "proposal_and_implementation",
+      "detail": "Proposal Desktop semasa; seksyen 3.4, 3.6, 3.7.2 dan 3.8. Maklumat pentadbiran, data rekaan dan tiada tindakan telefon sebenar."
+    },
+    "SRC-DRAFT": {
+      "name": "Cadangan senario rekaan untuk semakan",
+      "file": "01_Klinik_Contoh_Fact_Sheet.txt",
+      "kind": "proposed_fictional_scenario",
+      "detail": "Dikarang untuk pakej ini pada 27 Oktober 2026. Bukan fakta klinik sebenar dan belum diluluskan pengguna atau penyelia."
+    }
+  },
+  "facts": [
+    {
+      "fact_id": "KC-F01",
+      "title": "Nama dan jenis klinik",
+      "current_value": "Klinik Contoh; klinik rekaan untuk FYP",
+      "review_value": "Kekalkan Klinik Contoh sebagai klinik rekaan.",
+      "verification_status": "existing_fictional_fixture",
+      "source_ids": [
+        "SRC-CLINIC"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F02",
+      "title": "Lokasi bandar",
+      "current_value": "Shah Alam",
+      "review_value": "Kekalkan Shah Alam.",
+      "verification_status": "existing_fictional_fixture",
+      "source_ids": [
+        "SRC-CLINIC"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F03",
+      "title": "Waktu operasi hari bekerja",
+      "current_value": "Isnin hingga Jumaat, 9.00 pagi hingga 5.00 petang",
+      "review_value": "Kekalkan jadual mingguan ini.",
+      "verification_status": "existing_fictional_fixture",
+      "source_ids": [
+        "SRC-CLINIC"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F04",
+      "title": "Hujung minggu",
+      "current_value": "Sabtu dan Ahad tutup",
+      "review_value": "Kekalkan penutupan hujung minggu.",
+      "verification_status": "existing_fictional_fixture",
+      "source_ids": [
+        "SRC-CLINIC"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F05",
+      "title": "Cuti umum",
+      "current_value": "Belum tersedia",
+      "review_value": "Kekalkan sebagai belum tersedia sehingga ada keputusan senario.",
+      "verification_status": "information_unavailable",
+      "source_ids": [
+        "SRC-CLINIC"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F06",
+      "title": "Perkhidmatan",
+      "current_value": "Konsultasi pakar kulit",
+      "review_value": "Kekalkan konsultasi pakar kulit; kepakaran lain belum disenaraikan.",
+      "verification_status": "existing_fictional_fixture",
+      "source_ids": [
+        "SRC-CLINIC"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F07",
+      "title": "Pakar rekaan",
+      "current_value": "Dr. Ahmad (S001) dan Dr. Aina (S002); pakar kulit",
+      "review_value": "Kekalkan nama dan ID rekaan ini. Nama disenaraikan tidak bermakna slot sentiasa tersedia.",
+      "verification_status": "existing_implementation",
+      "source_ids": [
+        "SRC-APPT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F08",
+      "title": "Jenis temu janji",
+      "current_value": "Konsultasi baharu dan Susulan",
+      "review_value": "Kekalkan dua jenis temu janji ini.",
+      "verification_status": "existing_implementation",
+      "source_ids": [
+        "SRC-APPT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F09",
+      "title": "Kekosongan slot",
+      "current_value": "Disemak daripada SQLite mengikut pakar dan masa semasa",
+      "review_value": "Kekosongan mesti dibaca secara langsung; jangan simpan jawapan slot tertentu dalam FAQ.",
+      "verification_status": "dynamic_database_required",
+      "source_ids": [
+        "SRC-APPT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F10",
+      "title": "Semakan dan pengesahan",
+      "current_value": "Semakan sahaja tidak menempah slot; pengesahan jelas diperlukan",
+      "review_value": "Kekalkan pengesahan berasingan untuk membuat, membatalkan dan menjadualkan semula.",
+      "verification_status": "existing_implementation",
+      "source_ids": [
+        "SRC-APPT",
+        "SRC-UI"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F11",
+      "title": "Kod temu janji",
+      "current_value": "Diberikan selepas tempahan rekaan berjaya disahkan",
+      "review_value": "Pengguna menyimpan kod untuk mencari rekod dan mengurus perubahan.",
+      "verification_status": "existing_implementation",
+      "source_ids": [
+        "SRC-APPT",
+        "SRC-UI"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F12",
+      "title": "Perubahan temu janji",
+      "current_value": "Hanya temu janji aktif yang masih akan datang; penjadualan semula untuk pakar yang sama",
+      "review_value": "Kekalkan pemeriksaan slot semasa; kegagalan menukar slot mengekalkan tempahan asal.",
+      "verification_status": "existing_implementation",
+      "source_ids": [
+        "SRC-APPT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F13",
+      "title": "Tempoh sah semakan",
+      "current_value": "10 minit",
+      "review_value": "Selepas semakan tamat tempoh, sediakan semakan baharu sebelum mengesahkan.",
+      "verification_status": "existing_implementation",
+      "source_ids": [
+        "SRC-APPT",
+        "SRC-UI"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F14",
+      "title": "Identiti dan input tempahan",
+      "current_value": "Lima identiti demo; pakar, jenis temu janji, tarikh dan masa dipilih melalui borang",
+      "review_value": "Gunakan identiti demo dan pilihan borang; jangan gunakan rekod pesakit sebenar.",
+      "verification_status": "existing_implementation",
+      "source_ids": [
+        "SRC-APPT",
+        "SRC-UI"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F15",
+      "title": "Bahasa interaksi",
+      "current_value": "Bahasa Melayu dan pertanyaan campuran Melayu-Inggeris dalam skop projek",
+      "review_value": "Jawapan FAQ menggunakan Bahasa Melayu Malaysia. Ini skop sokongan, bukan tuntutan ketepatan 100 peratus.",
+      "verification_status": "proposal_and_implementation",
+      "source_ids": [
+        "SRC-SCOPE",
+        "SRC-UI"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F16",
+      "title": "Saluran prototaip",
+      "current_value": "Mikrofon pelayar/laptop; teks dan borang",
+      "review_value": "Tiada sambungan panggilan telefon sebenar atau pemindahan automatik kepada staf.",
+      "verification_status": "proposal_and_implementation",
+      "source_ids": [
+        "SRC-SCOPE",
+        "SRC-UI"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F17",
+      "title": "Batas perubatan",
+      "current_value": "Pembantu pentadbiran; tiada diagnosis, cadangan ubat, dos atau nasihat rawatan",
+      "review_value": "Kekalkan dasar tetap dalam enjin. FAQ penerangan skop tidak menggantikan pemeriksaan keselamatan.",
+      "verification_status": "proposal_and_implementation",
+      "source_ids": [
+        "SRC-SCOPE"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F18",
+      "title": "Data pengguna",
+      "current_value": "Identiti demo dan rekod temu janji rekaan",
+      "review_value": "Gunakan data rekaan untuk pembangunan; jangan masukkan maklumat pesakit sebenar.",
+      "verification_status": "proposal_and_implementation",
+      "source_ids": [
+        "SRC-SCOPE",
+        "SRC-APPT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F19",
+      "title": "Alamat penuh",
+      "current_value": "Belum tersedia dalam prototaip semasa",
+      "review_value": "CADANGAN: Unit DEMO-01, Bangunan Klinik Contoh (rekaan), Shah Alam, Selangor. Alamat ini rekaan dan bukan lokasi untuk dilawati.",
+      "verification_status": "proposed_fictional",
+      "source_ids": [
+        "SRC-DRAFT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F20",
+      "title": "Nombor telefon klinik",
+      "current_value": "Belum tersedia",
+      "review_value": "Kekalkan belum tersedia. Tiada nombor telefon sebenar direka untuk pakej ini.",
+      "verification_status": "information_unavailable",
+      "source_ids": [
+        "SRC-CLINIC"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F21",
+      "title": "Nombor WhatsApp klinik",
+      "current_value": "Belum tersedia",
+      "review_value": "Kekalkan belum tersedia sehingga saluran demo diputuskan.",
+      "verification_status": "information_unavailable",
+      "source_ids": [
+        "SRC-CLINIC"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F22",
+      "title": "Pautan peta",
+      "current_value": "Belum tersedia",
+      "review_value": "Jangan sediakan pautan navigasi ke alamat rekaan.",
+      "verification_status": "information_unavailable",
+      "source_ids": [
+        "SRC-DRAFT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F23",
+      "title": "Yuran konsultasi baharu",
+      "current_value": "Belum tersedia dalam prototaip semasa",
+      "review_value": "CADANGAN: RM80 untuk konsultasi baharu dalam senario rekaan; bukan sebut harga klinik sebenar.",
+      "verification_status": "proposed_fictional",
+      "source_ids": [
+        "SRC-DRAFT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F24",
+      "title": "Yuran konsultasi susulan",
+      "current_value": "Belum tersedia dalam prototaip semasa",
+      "review_value": "CADANGAN: RM50 untuk konsultasi susulan dalam senario rekaan; bukan sebut harga klinik sebenar.",
+      "verification_status": "proposed_fictional",
+      "source_ids": [
+        "SRC-DRAFT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F25",
+      "title": "Ubat prosedur dan jumlah bil",
+      "current_value": "Belum tersedia",
+      "review_value": "Yuran konsultasi yang dicadangkan tidak menentukan caj ubat, prosedur atau jumlah bil. Jangan mereka jumlah.",
+      "verification_status": "information_unavailable",
+      "source_ids": [
+        "SRC-DRAFT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F26",
+      "title": "Kaedah bayaran",
+      "current_value": "Belum ditetapkan",
+      "review_value": "CADANGAN: tunai, kad debit/kredit dan QR untuk senario rekaan sahaja. Tiada kutipan bayaran dibina dalam aplikasi.",
+      "verification_status": "proposed_fictional",
+      "source_ids": [
+        "SRC-DRAFT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F27",
+      "title": "Bayaran melalui aplikasi",
+      "current_value": "Tiada modul pembayaran dalam antara muka semasa",
+      "review_value": "Borang hanya mengurus temu janji rekaan; jangan mendakwa wang telah diterima.",
+      "verification_status": "existing_implementation",
+      "source_ids": [
+        "SRC-UI"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F28",
+      "title": "Panel dan perlindungan insurans",
+      "current_value": "Senarai panel belum tersedia",
+      "review_value": "Kekalkan belum tersedia; jangan menukar ketiadaan maklumat kepada jawapan ya atau tidak.",
+      "verification_status": "information_unavailable",
+      "source_ids": [
+        "SRC-CLINIC"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F29",
+      "title": "Surat rujukan",
+      "current_value": "Belum ditetapkan",
+      "review_value": "CADANGAN: surat rujukan tidak diperlukan bagi konsultasi rekaan dalam senario ini. Jangan kumpulkan surat atau rekod perubatan sebenar.",
+      "verification_status": "proposed_fictional",
+      "source_ids": [
+        "SRC-DRAFT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F30",
+      "title": "Tempat letak kereta",
+      "current_value": "Belum tersedia dalam prototaip semasa",
+      "review_value": "CADANGAN: tempat letak kereta disediakan dalam senario rekaan; kapasiti dan kekosongan tidak ditetapkan.",
+      "verification_status": "proposed_fictional",
+      "source_ids": [
+        "SRC-DRAFT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F31",
+      "title": "Caj tempat letak kereta",
+      "current_value": "Belum tersedia",
+      "review_value": "Jangan mendakwa tempat letak kereta percuma atau memberikan tarif.",
+      "verification_status": "information_unavailable",
+      "source_ids": [
+        "SRC-DRAFT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F32",
+      "title": "Akses kerusi roda",
+      "current_value": "Belum tersedia",
+      "review_value": "Jangan mendakwa kemudahan boleh diakses atau tidak boleh diakses tanpa butiran senario yang diluluskan.",
+      "verification_status": "information_unavailable",
+      "source_ids": [
+        "SRC-DRAFT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F33",
+      "title": "Masa hadir awal",
+      "current_value": "Belum ditetapkan",
+      "review_value": "CADANGAN: hadir 15 minit sebelum temu janji dalam senario rekaan.",
+      "verification_status": "proposed_fictional",
+      "source_ids": [
+        "SRC-DRAFT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F34",
+      "title": "Kehadiran lewat",
+      "current_value": "Tiada modul daftar hadir atau pengurusan ketibaan dalam prototaip semasa",
+      "review_value": "Minta semakan staf untuk urusan ketibaan; jangan mendakwa sistem telah menerima ketibaan atau membatalkan secara automatik.",
+      "verification_status": "existing_implementation",
+      "source_ids": [
+        "SRC-UI",
+        "SRC-APPT"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    },
+    {
+      "fact_id": "KC-F35",
+      "title": "Hubungan manusia",
+      "current_value": "Tiada panggilan atau pemindahan sebenar dilaksanakan",
+      "review_value": "Rujukan kepada kakitangan hanya arahan kepada pengguna; jangan mendakwa staf telah dihubungi.",
+      "verification_status": "proposal_and_implementation",
+      "source_ids": [
+        "SRC-SCOPE",
+        "SRC-UI"
+      ],
+      "review_status": "pending_review",
+      "reviewer": "",
+      "review_date": "",
+      "review_notes": ""
+    }
+  ]
+}

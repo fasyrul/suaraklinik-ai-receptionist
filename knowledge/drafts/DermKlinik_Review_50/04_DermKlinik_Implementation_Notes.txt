@@ -1,0 +1,17 @@
+﻿DERMKLINIK IMPLEMENTATION AFTER REVIEW
+
+This file explains the work needed after the user accepts the scenario.
+The clinic information in this package is invented. It is not verified real-clinic data.
+
+1. Apply the approved DermKlinik branding, clinic facts and policies consistently.
+2. Extend the existing FAQ import and retrieval logic to handle multiple FAQ records per broad category. These draft JSON files are not drop-in replacements for the current loader.
+3. Keep approved weekly specialist rosters separate from live appointment availability.
+4. Update scheduling for the proposed Saturday sessions, specialist-specific weekdays, lunch break, 30-minute planning slots and 30-day horizon.
+5. The proposed public-holiday closure requires an explicit, verified calendar before corresponding slots can be generated. This package does not fabricate holiday dates.
+6. Preserve existing appointment records and historical exports. New specialist identifiers require a controlled migration or a separate clearly identified scenario database; do not overwrite existing bookings or assign old bookings to new doctors silently.
+7. Static FAQ text may explain a procedure for booking, but cannot prove availability, save/cancel/reschedule an appointment, verify payment, or contact staff.
+8. Keep medical and emergency policy routing active. FAQ records labelled safety_policy must not replace those runtime checks.
+9. Telephone/WhatsApp values containing X and all .example addresses are demonstrative placeholders, not real contact endpoints. No website, telephone service or payment system was published or configured.
+10. Final RAGAS, intent, safety and speech test files must remain separate from indexed knowledge and development examples. Related paraphrases stay in the same development partition.
+
+All 60 profile entries and 50 FAQs are pending review; approved_for_index is false.

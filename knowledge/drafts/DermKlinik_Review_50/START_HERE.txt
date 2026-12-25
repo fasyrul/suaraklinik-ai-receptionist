@@ -1,0 +1,16 @@
+﻿DERMKLINIK REVIEW PACKAGE
+
+Open 03_DermKlinik_Review.html in a browser for the full reading/printing view.
+Edit 01_DermKlinik_Clinic_Profile.txt to review the 60 scenario facts and policies.
+Edit 02_DermKlinik_FAQ_50.txt to review the first 50 Q&A records.
+Record Accept / Revise / Reject, reviewer, date and comments.
+
+This package uses DermKlinik throughout. It is a realistic fictional FYP scenario, not verified information about a real provider.
+There are 25 BM questions and 25 Malay-English questions across ten categories.
+All facts, names, prices, panels, address, schedules and policies require review.
+Phone/WhatsApp use X placeholders; emails and website use .example addresses.
+No actual phone numbers, professional registration numbers or live contact services are invented.
+
+The JSON and JSONL files support later processing. They have not been indexed.
+04_DermKlinik_Implementation_Notes.txt records the changes needed after review.
+The running prototype and existing appointments remain untouched by this draft package.

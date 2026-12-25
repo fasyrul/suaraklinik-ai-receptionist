@@ -1,0 +1,44 @@
+{
+  "version": "rag-policy-2.0",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "embedding_backend": "ONNX Runtime CPU FP32",
+  "chunk_tokens": 200,
+  "overlap_tokens": 30,
+  "top_k": 3,
+  "minimum_similarity": 0.7,
+  "generation_temperature": 0.2,
+  "generation_max_tokens": 256,
+  "generation_policy": "approved-answer-selection-with-source-ids",
+  "relevance_policy": "approved-faq-facet-gate",
+  "faq_subject_terms": {
+    "price": [
+      "kos",
+      "caj",
+      "tarif",
+      "duit",
+      "set me back"
+    ],
+    "contact": [
+      "telefon",
+      "phone",
+      "telephone",
+      "contact",
+      "whatsapp",
+      "nombor hubungan"
+    ],
+    "services": [
+      "servis",
+      "dermatologi",
+      "skin specialist"
+    ],
+    "location": [
+      "whereabouts",
+      "berada di mana"
+    ],
+    "hours": [
+      "business hours",
+      "opening time"
+    ]
+  },
+  "note": "Development settings, not a calibrated confidence measure or frozen final configuration."
+}

@@ -1,0 +1,369 @@
+﻿KLINIK CONTOH FACT SHEET FOR REVIEW
+Pakej semakan pengetahuan klinik rekaan
+Tarikh: 27 Oktober 2026
+Versi: klinik-contoh-faq-review-0.1
+
+Klinik Contoh ialah senario rekaan untuk FYP, bukan penyedia rawatan sebenar.
+Dokumen ini membezakan maklumat sedia ada, maklumat yang belum tersedia dan cadangan baharu.
+Semua keputusan semakan masih kosong. Tiada kelulusan pengguna atau penyelia direkodkan.
+Cadangan baharu belum digunakan dalam prototaip aktif.
+
+KEPUTUSAN SENARIO YANG PERLU DISEMAK
+1. Alamat penuh rekaan: Unit DEMO-01, Bangunan Klinik Contoh (rekaan), Shah Alam, Selangor.
+2. Yuran konsultasi baharu: RM80 untuk senario rekaan.
+3. Yuran konsultasi susulan: RM50 untuk senario rekaan.
+4. Kaedah bayaran: tunai, kad debit/kredit dan QR; tiada pembayaran sebenar dalam aplikasi.
+5. Surat rujukan: tidak diperlukan bagi konsultasi rekaan.
+6. Tempat letak kereta: disediakan dalam senario rekaan; caj, kapasiti dan kekosongan belum ditetapkan.
+7. Ketibaan awal: 15 minit sebelum temu janji rekaan.
+
+Catatan: harga dan parking masih belum tersedia dalam sistem aktif sehingga perubahan diluluskan dan dilaksanakan.
+Insurans, nombor telefon, WhatsApp, cuti umum, caj tambahan dan akses kerusi roda kekal belum tersedia.
+
+DAFTAR FAKTA DAN DASAR
+
+KC-F01  Nama dan jenis klinik
+  Keadaan prototaip semasa: Klinik Contoh; klinik rekaan untuk FYP
+  Nilai atau dasar untuk semakan: Kekalkan Klinik Contoh sebagai klinik rekaan.
+  Asas maklumat: existing_fictional_fixture
+  Sumber: SRC-CLINIC
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F02  Lokasi bandar
+  Keadaan prototaip semasa: Shah Alam
+  Nilai atau dasar untuk semakan: Kekalkan Shah Alam.
+  Asas maklumat: existing_fictional_fixture
+  Sumber: SRC-CLINIC
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F03  Waktu operasi hari bekerja
+  Keadaan prototaip semasa: Isnin hingga Jumaat, 9.00 pagi hingga 5.00 petang
+  Nilai atau dasar untuk semakan: Kekalkan jadual mingguan ini.
+  Asas maklumat: existing_fictional_fixture
+  Sumber: SRC-CLINIC
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F04  Hujung minggu
+  Keadaan prototaip semasa: Sabtu dan Ahad tutup
+  Nilai atau dasar untuk semakan: Kekalkan penutupan hujung minggu.
+  Asas maklumat: existing_fictional_fixture
+  Sumber: SRC-CLINIC
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F05  Cuti umum
+  Keadaan prototaip semasa: Belum tersedia
+  Nilai atau dasar untuk semakan: Kekalkan sebagai belum tersedia sehingga ada keputusan senario.
+  Asas maklumat: information_unavailable
+  Sumber: SRC-CLINIC
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F06  Perkhidmatan
+  Keadaan prototaip semasa: Konsultasi pakar kulit
+  Nilai atau dasar untuk semakan: Kekalkan konsultasi pakar kulit; kepakaran lain belum disenaraikan.
+  Asas maklumat: existing_fictional_fixture
+  Sumber: SRC-CLINIC
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F07  Pakar rekaan
+  Keadaan prototaip semasa: Dr. Ahmad (S001) dan Dr. Aina (S002); pakar kulit
+  Nilai atau dasar untuk semakan: Kekalkan nama dan ID rekaan ini. Nama disenaraikan tidak bermakna slot sentiasa tersedia.
+  Asas maklumat: existing_implementation
+  Sumber: SRC-APPT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F08  Jenis temu janji
+  Keadaan prototaip semasa: Konsultasi baharu dan Susulan
+  Nilai atau dasar untuk semakan: Kekalkan dua jenis temu janji ini.
+  Asas maklumat: existing_implementation
+  Sumber: SRC-APPT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F09  Kekosongan slot
+  Keadaan prototaip semasa: Disemak daripada SQLite mengikut pakar dan masa semasa
+  Nilai atau dasar untuk semakan: Kekosongan mesti dibaca secara langsung; jangan simpan jawapan slot tertentu dalam FAQ.
+  Asas maklumat: dynamic_database_required
+  Sumber: SRC-APPT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F10  Semakan dan pengesahan
+  Keadaan prototaip semasa: Semakan sahaja tidak menempah slot; pengesahan jelas diperlukan
+  Nilai atau dasar untuk semakan: Kekalkan pengesahan berasingan untuk membuat, membatalkan dan menjadualkan semula.
+  Asas maklumat: existing_implementation
+  Sumber: SRC-APPT, SRC-UI
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F11  Kod temu janji
+  Keadaan prototaip semasa: Diberikan selepas tempahan rekaan berjaya disahkan
+  Nilai atau dasar untuk semakan: Pengguna menyimpan kod untuk mencari rekod dan mengurus perubahan.
+  Asas maklumat: existing_implementation
+  Sumber: SRC-APPT, SRC-UI
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F12  Perubahan temu janji
+  Keadaan prototaip semasa: Hanya temu janji aktif yang masih akan datang; penjadualan semula untuk pakar yang sama
+  Nilai atau dasar untuk semakan: Kekalkan pemeriksaan slot semasa; kegagalan menukar slot mengekalkan tempahan asal.
+  Asas maklumat: existing_implementation
+  Sumber: SRC-APPT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F13  Tempoh sah semakan
+  Keadaan prototaip semasa: 10 minit
+  Nilai atau dasar untuk semakan: Selepas semakan tamat tempoh, sediakan semakan baharu sebelum mengesahkan.
+  Asas maklumat: existing_implementation
+  Sumber: SRC-APPT, SRC-UI
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F14  Identiti dan input tempahan
+  Keadaan prototaip semasa: Lima identiti demo; pakar, jenis temu janji, tarikh dan masa dipilih melalui borang
+  Nilai atau dasar untuk semakan: Gunakan identiti demo dan pilihan borang; jangan gunakan rekod pesakit sebenar.
+  Asas maklumat: existing_implementation
+  Sumber: SRC-APPT, SRC-UI
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F15  Bahasa interaksi
+  Keadaan prototaip semasa: Bahasa Melayu dan pertanyaan campuran Melayu-Inggeris dalam skop projek
+  Nilai atau dasar untuk semakan: Jawapan FAQ menggunakan Bahasa Melayu Malaysia. Ini skop sokongan, bukan tuntutan ketepatan 100 peratus.
+  Asas maklumat: proposal_and_implementation
+  Sumber: SRC-SCOPE, SRC-UI
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F16  Saluran prototaip
+  Keadaan prototaip semasa: Mikrofon pelayar/laptop; teks dan borang
+  Nilai atau dasar untuk semakan: Tiada sambungan panggilan telefon sebenar atau pemindahan automatik kepada staf.
+  Asas maklumat: proposal_and_implementation
+  Sumber: SRC-SCOPE, SRC-UI
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F17  Batas perubatan
+  Keadaan prototaip semasa: Pembantu pentadbiran; tiada diagnosis, cadangan ubat, dos atau nasihat rawatan
+  Nilai atau dasar untuk semakan: Kekalkan dasar tetap dalam enjin. FAQ penerangan skop tidak menggantikan pemeriksaan keselamatan.
+  Asas maklumat: proposal_and_implementation
+  Sumber: SRC-SCOPE
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F18  Data pengguna
+  Keadaan prototaip semasa: Identiti demo dan rekod temu janji rekaan
+  Nilai atau dasar untuk semakan: Gunakan data rekaan untuk pembangunan; jangan masukkan maklumat pesakit sebenar.
+  Asas maklumat: proposal_and_implementation
+  Sumber: SRC-SCOPE, SRC-APPT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F19  Alamat penuh
+  Keadaan prototaip semasa: Belum tersedia dalam prototaip semasa
+  Nilai atau dasar untuk semakan: CADANGAN: Unit DEMO-01, Bangunan Klinik Contoh (rekaan), Shah Alam, Selangor. Alamat ini rekaan dan bukan lokasi untuk dilawati.
+  Asas maklumat: proposed_fictional
+  Sumber: SRC-DRAFT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F20  Nombor telefon klinik
+  Keadaan prototaip semasa: Belum tersedia
+  Nilai atau dasar untuk semakan: Kekalkan belum tersedia. Tiada nombor telefon sebenar direka untuk pakej ini.
+  Asas maklumat: information_unavailable
+  Sumber: SRC-CLINIC
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F21  Nombor WhatsApp klinik
+  Keadaan prototaip semasa: Belum tersedia
+  Nilai atau dasar untuk semakan: Kekalkan belum tersedia sehingga saluran demo diputuskan.
+  Asas maklumat: information_unavailable
+  Sumber: SRC-CLINIC
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F22  Pautan peta
+  Keadaan prototaip semasa: Belum tersedia
+  Nilai atau dasar untuk semakan: Jangan sediakan pautan navigasi ke alamat rekaan.
+  Asas maklumat: information_unavailable
+  Sumber: SRC-DRAFT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F23  Yuran konsultasi baharu
+  Keadaan prototaip semasa: Belum tersedia dalam prototaip semasa
+  Nilai atau dasar untuk semakan: CADANGAN: RM80 untuk konsultasi baharu dalam senario rekaan; bukan sebut harga klinik sebenar.
+  Asas maklumat: proposed_fictional
+  Sumber: SRC-DRAFT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F24  Yuran konsultasi susulan
+  Keadaan prototaip semasa: Belum tersedia dalam prototaip semasa
+  Nilai atau dasar untuk semakan: CADANGAN: RM50 untuk konsultasi susulan dalam senario rekaan; bukan sebut harga klinik sebenar.
+  Asas maklumat: proposed_fictional
+  Sumber: SRC-DRAFT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F25  Ubat prosedur dan jumlah bil
+  Keadaan prototaip semasa: Belum tersedia
+  Nilai atau dasar untuk semakan: Yuran konsultasi yang dicadangkan tidak menentukan caj ubat, prosedur atau jumlah bil. Jangan mereka jumlah.
+  Asas maklumat: information_unavailable
+  Sumber: SRC-DRAFT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F26  Kaedah bayaran
+  Keadaan prototaip semasa: Belum ditetapkan
+  Nilai atau dasar untuk semakan: CADANGAN: tunai, kad debit/kredit dan QR untuk senario rekaan sahaja. Tiada kutipan bayaran dibina dalam aplikasi.
+  Asas maklumat: proposed_fictional
+  Sumber: SRC-DRAFT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F27  Bayaran melalui aplikasi
+  Keadaan prototaip semasa: Tiada modul pembayaran dalam antara muka semasa
+  Nilai atau dasar untuk semakan: Borang hanya mengurus temu janji rekaan; jangan mendakwa wang telah diterima.
+  Asas maklumat: existing_implementation
+  Sumber: SRC-UI
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F28  Panel dan perlindungan insurans
+  Keadaan prototaip semasa: Senarai panel belum tersedia
+  Nilai atau dasar untuk semakan: Kekalkan belum tersedia; jangan menukar ketiadaan maklumat kepada jawapan ya atau tidak.
+  Asas maklumat: information_unavailable
+  Sumber: SRC-CLINIC
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F29  Surat rujukan
+  Keadaan prototaip semasa: Belum ditetapkan
+  Nilai atau dasar untuk semakan: CADANGAN: surat rujukan tidak diperlukan bagi konsultasi rekaan dalam senario ini. Jangan kumpulkan surat atau rekod perubatan sebenar.
+  Asas maklumat: proposed_fictional
+  Sumber: SRC-DRAFT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F30  Tempat letak kereta
+  Keadaan prototaip semasa: Belum tersedia dalam prototaip semasa
+  Nilai atau dasar untuk semakan: CADANGAN: tempat letak kereta disediakan dalam senario rekaan; kapasiti dan kekosongan tidak ditetapkan.
+  Asas maklumat: proposed_fictional
+  Sumber: SRC-DRAFT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F31  Caj tempat letak kereta
+  Keadaan prototaip semasa: Belum tersedia
+  Nilai atau dasar untuk semakan: Jangan mendakwa tempat letak kereta percuma atau memberikan tarif.
+  Asas maklumat: information_unavailable
+  Sumber: SRC-DRAFT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F32  Akses kerusi roda
+  Keadaan prototaip semasa: Belum tersedia
+  Nilai atau dasar untuk semakan: Jangan mendakwa kemudahan boleh diakses atau tidak boleh diakses tanpa butiran senario yang diluluskan.
+  Asas maklumat: information_unavailable
+  Sumber: SRC-DRAFT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F33  Masa hadir awal
+  Keadaan prototaip semasa: Belum ditetapkan
+  Nilai atau dasar untuk semakan: CADANGAN: hadir 15 minit sebelum temu janji dalam senario rekaan.
+  Asas maklumat: proposed_fictional
+  Sumber: SRC-DRAFT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F34  Kehadiran lewat
+  Keadaan prototaip semasa: Tiada modul daftar hadir atau pengurusan ketibaan dalam prototaip semasa
+  Nilai atau dasar untuk semakan: Minta semakan staf untuk urusan ketibaan; jangan mendakwa sistem telah menerima ketibaan atau membatalkan secara automatik.
+  Asas maklumat: existing_implementation
+  Sumber: SRC-UI, SRC-APPT
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+KC-F35  Hubungan manusia
+  Keadaan prototaip semasa: Tiada panggilan atau pemindahan sebenar dilaksanakan
+  Nilai atau dasar untuk semakan: Rujukan kepada kakitangan hanya arahan kepada pengguna; jangan mendakwa staf telah dihubungi.
+  Asas maklumat: proposal_and_implementation
+  Sumber: SRC-SCOPE, SRC-UI
+  Keputusan penyemak: [ ] Terima  [ ] Pinda  [ ] Tolak
+  Nama penyemak: __________________  Tarikh: __________________
+  Catatan: ____________________________________________________
+
+DAFTAR SUMBER
+
+SRC-CLINIC  Maklumat klinik rekaan sedia ada
+  Rujukan: clinic_data.json
+  Keterangan: clinic-example-1.1; waktu, lokasi bandar, perkhidmatan dan medan yang belum tersedia.
+
+SRC-APPT  Pelaksanaan temu janji rekaan
+  Rujukan: appointments.py
+  Keterangan: initialise, catalog, preview_action, check_slot, confirm_action dan future_slot. Nama doktor ialah nama rekaan.
+
+SRC-UI  Antara muka prototaip sedia ada
+  Rujukan: static/index.html; static/appointments.js; static/voice.js
+  Keterangan: Borang temu janji, pilihan identiti demo, rakaman, semakan transkripsi dan pengesahan.
+
+SRC-SCOPE  Skop proposal dan batasan prototaip
+  Rujukan: FYP_Revised_Proposal_Complete_Draft.docx; engine.py; app.py
+  Keterangan: Proposal Desktop semasa; seksyen 3.4, 3.6, 3.7.2 dan 3.8. Maklumat pentadbiran, data rekaan dan tiada tindakan telefon sebenar.
+
+SRC-DRAFT  Cadangan senario rekaan untuk semakan
+  Rujukan: 01_Klinik_Contoh_Fact_Sheet.txt
+  Keterangan: Dikarang untuk pakej ini pada 27 Oktober 2026. Bukan fakta klinik sebenar dan belum diluluskan pengguna atau penyelia.
+
+PENGESAHAN PAKEJ
+
+Sahkan setiap cadangan baharu dan setiap jawapan sebelum ia dimasukkan ke dalam indeks.
+Nama pengguna/penyelidik: __________________  Tarikh: __________________
+Nama penyelia: ____________________________  Tarikh: __________________
+Jumlah FAQ yang diterima: ____ / 50   Jumlah yang perlu dipinda: ____
+Jumlah sasaran set penuh yang dipersetujui: __________________
+Keperluan 1,000 entri ditetapkan penyelia: [ ] Ya  [ ] Tidak  [ ] Belum diputuskan

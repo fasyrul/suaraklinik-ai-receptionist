@@ -1,0 +1,66 @@
+{
+  "package_version": "klinik-contoh-faq-review-0.1",
+  "date": "2026-10-27",
+  "faq_count": 50,
+  "language_counts": {
+    "BM": 25,
+    "BM_EN": 25
+  },
+  "category_counts": {
+    "hours": 5,
+    "location_contact": 5,
+    "services_specialists": 5,
+    "fees_payment": 5,
+    "insurance_documents": 5,
+    "booking": 5,
+    "confirmation_availability": 5,
+    "appointment_changes": 5,
+    "facilities_arrival": 5,
+    "scope_language": 5
+  },
+  "fact_count": 35,
+  "proposed_fact_count": 7,
+  "questions_using_proposed_facts": 9,
+  "pending_review_count": 50,
+  "approved_for_index_count": 0,
+  "current_live_files_sha256": {
+    "clinic_data.json": "ede61dab22cf9d8a5a3380cd20303836055eb5afc6f0f0f377dc6ecfa85026e8",
+    "knowledge\\extra_faqs.json": "035f599cfcb3bb6fc7c5b1fd4f0b2672dfc7bb5560e019f26f2dbd11cf577d5f",
+    "knowledge\\index_manifest.json": "ee3e03849f499f42dd74792998cf68a617434781bbcd85b11ebb67c16b9985df"
+  },
+  "live_files_unchanged": true,
+  "dataset_role": "knowledge_development_review",
+  "final_test_included": false,
+  "source_registry": {
+    "SRC-CLINIC": {
+      "name": "Maklumat klinik rekaan sedia ada",
+      "file": "clinic_data.json",
+      "kind": "existing_fictional_fixture",
+      "detail": "clinic-example-1.1; waktu, lokasi bandar, perkhidmatan dan medan yang belum tersedia."
+    },
+    "SRC-APPT": {
+      "name": "Pelaksanaan temu janji rekaan",
+      "file": "appointments.py",
+      "kind": "existing_implementation",
+      "detail": "initialise, catalog, preview_action, check_slot, confirm_action dan future_slot. Nama doktor ialah nama rekaan."
+    },
+    "SRC-UI": {
+      "name": "Antara muka prototaip sedia ada",
+      "file": "static/index.html; static/appointments.js; static/voice.js",
+      "kind": "existing_implementation",
+      "detail": "Borang temu janji, pilihan identiti demo, rakaman, semakan transkripsi dan pengesahan."
+    },
+    "SRC-SCOPE": {
+      "name": "Skop proposal dan batasan prototaip",
+      "file": "FYP_Revised_Proposal_Complete_Draft.docx; engine.py; app.py",
+      "kind": "proposal_and_implementation",
+      "detail": "Proposal Desktop semasa; seksyen 3.4, 3.6, 3.7.2 dan 3.8. Maklumat pentadbiran, data rekaan dan tiada tindakan telefon sebenar."
+    },
+    "SRC-DRAFT": {
+      "name": "Cadangan senario rekaan untuk semakan",
+      "file": "01_Klinik_Contoh_Fact_Sheet.txt",
+      "kind": "proposed_fictional_scenario",
+      "detail": "Dikarang untuk pakej ini pada 27 Oktober 2026. Bukan fakta klinik sebenar dan belum diluluskan pengguna atau penyelia."
+    }
+  }
+}

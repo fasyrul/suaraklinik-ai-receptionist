@@ -1,0 +1,12 @@
+{
+  "version": "ms-beam5-vad-clinic-v2",
+  "model": "Systran/faster-whisper-base",
+  "initial_prompt": "VisKlinik. Pertanyaan klinik pakar mata dalam Bahasa Melayu Malaysia dan English. Panel insurans, insurance, cover, coverage. Isnin, Selasa, Rabu, Khamis, Jumaat, Sabtu, Ahad. Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Klinik, clinic, open, tutup, tak, doktor, temu janji, appointment.",
+  "language": "ms",
+  "beam_size": 5,
+  "temperature": 0,
+  "condition_on_previous_text": false,
+  "vad_filter": true,
+  "reason": "Vocabulary hint tested on two supplied development recordings; no substitution postprocessing",
+  "prompt_sha256": "4301a4fdc439c1cfd253b88e8c5782e1479ff6911ad6159642ab14ec010c5e15"
+}

@@ -1,0 +1,968 @@
+{
+  "version": "dermklinik-1.0",
+  "scenario_id": "dermklinik",
+  "name": "DermKlinik",
+  "fictional": true,
+  "approval": {
+    "status": "accepted_development",
+    "approved_by": "user_in_chat",
+    "approved_date": "2026-10-29",
+    "basis": "User accepted the DermKlinik development scenario and confirmed integration; future edits remain permitted.",
+    "supervisor_approval_recorded": false,
+    "real_clinic_verification": false
+  },
+  "location": "Shah Alam, Selangor",
+  "full_address": "Alamat untuk lawatan tidak tersedia melalui kaunter ini.",
+  "contact": {
+    "phone": "03-XXXX 2680",
+    "whatsapp": "01X-XXX 2680",
+    "email": "reception@dermklinik.example",
+    "website": "https://www.dermklinik.example",
+    "placeholders": true
+  },
+  "services": [
+    "konsultasi pakar kulit bagi kulit, rambut dan kuku"
+  ],
+  "consultation_price": "RM150",
+  "followup_price": "RM100",
+  "insurance_panels": [
+    "DermCare Corporate Demo",
+    "SihatPlus Panel Demo"
+  ],
+  "payment_methods": [
+    "tunai",
+    "kad debit",
+    "kad kredit",
+    "QR"
+  ],
+  "parking": "Terdapat 10 petak parkir, termasuk satu petak akses khas. Dua jam pertama percuma; selepas itu RM2 sejam. Kekosongan parking semasa tidak dijamin.",
+  "booking_connected": true,
+  "hours": {
+    "isnin": {
+      "open": "09:00",
+      "close": "17:00"
+    },
+    "selasa": {
+      "open": "09:00",
+      "close": "17:00"
+    },
+    "rabu": {
+      "open": "09:00",
+      "close": "17:00"
+    },
+    "khamis": {
+      "open": "09:00",
+      "close": "17:00"
+    },
+    "jumaat": {
+      "open": "09:00",
+      "close": "17:00"
+    },
+    "sabtu": {
+      "open": "09:00",
+      "close": "13:00"
+    },
+    "ahad": null
+  },
+  "specialists": [
+    {
+      "id": "DERM-D01",
+      "name": "Dr. Nadia Farhana (rekaan)",
+      "short_name": "Dr. Nadia",
+      "specialty": "Pakar kulit (rekaan)",
+      "roster": [
+        {
+          "weekdays": [
+            0,
+            2,
+            4
+          ],
+          "sessions": [
+            [
+              "09:00",
+              "13:00"
+            ],
+            [
+              "14:00",
+              "17:00"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DERM-D02",
+      "name": "Dr. Amir Hakim (rekaan)",
+      "short_name": "Dr. Amir",
+      "specialty": "Pakar kulit (rekaan)",
+      "roster": [
+        {
+          "weekdays": [
+            1,
+            3
+          ],
+          "sessions": [
+            [
+              "09:00",
+              "13:00"
+            ],
+            [
+              "14:00",
+              "17:00"
+            ]
+          ]
+        },
+        {
+          "weekdays": [
+            5
+          ],
+          "sessions": [
+            [
+              "09:00",
+              "13:00"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "appointment_settings": {
+    "database_file": "data/dermklinik.sqlite3",
+    "slot_minutes": 30,
+    "horizon_days": 30,
+    "preview_minutes": 10,
+    "lunch": {
+      "start": "13:00",
+      "end": "14:00"
+    },
+    "calendar_file": "knowledge/selangor_closures.json"
+  },
+  "policies": {
+    "holiday": "Klinik ditutup pada Ahad dan cuti umum yang direkodkan dalam kalendar Selangor. Jadual mingguan tidak mengatasi penutupan cuti umum.",
+    "consultation_scope": "Perkhidmatan utama ialah konsultasi pakar kulit bagi kulit, rambut dan kuku. Penilaian keadaan dilakukan oleh doktor.",
+    "service_examples": "Permohonan konsultasi untuk jerawat, ekzema, psoriasis serta masalah rambut atau kuku termasuk dalam skop perkhidmatan.",
+    "procedures": "Penilaian untuk biopsi kulit kecil, krioterapi dan ujian tampalan. Kesesuaian, persediaan, harga dan tarikh prosedur ditentukan oleh doktor; borang konsultasi tidak menjadualkan prosedur secara automatik.",
+    "cosmetic_exclusions": "Tiada Botox, filler atau laser kosmetik di DermKlinik.",
+    "test_results": "Keputusan ujian diterangkan oleh doktor selepas pengesahan identiti melalui urusan klinik. Pembantu pentadbiran tidak mentafsir atau mendedahkan keputusan perubatan.",
+    "additional_fees": "Yuran konsultasi tidak termasuk ubat, prosedur atau ujian. Caj item tersebut ditentukan selepas penilaian doktor dan dimaklumkan sebelum urusan berkaitan dipersetujui. Jumlah bil tidak boleh direka oleh pembantu.",
+    "discounts": "Tiada diskaun pelajar, warga emas atau pakej promosi. Yuran konsultasi tidak berubah mengikut umur.",
+    "deposit": "Tiada deposit diperlukan untuk tempahan konsultasi. Bayaran urusan klinik dibuat di kaunter selepas konsultasi; permohonan bayaran atau pertikaian bil dirujuk kepada kakitangan.",
+    "panel_verification": "Kakitangan perlu menyemak keahlian, surat jaminan jika diperlukan dan skop perlindungan; senarai panel tidak menjamin semua caj dilindungi.",
+    "other_panels": "Panel selain yang disenaraikan belum disahkan. Jangan menganggap penerimaan, penolakan atau perlindungan sesuatu panel tanpa semakan kakitangan.",
+    "self_pay": "Bayaran sendiri tersedia. Kelayakan bayaran balik daripada mana-mana insurans bergantung pada polisi pengguna dan tidak dijamin oleh DermKlinik.",
+    "referral": "Surat rujukan tidak diwajibkan untuk memohon konsultasi. Bawa surat rujukan jika ada.",
+    "visit_documents": "Pengenalan diri, kod temu janji serta dokumen panel atau surat rujukan jika berkaitan. Jangan muat naik dokumen peribadi ke kaunter ini.",
+    "changes": "Perubahan sendiri melalui borang hanya untuk pakar yang sama dan slot baharu yang tersedia. Pertukaran pakar dirujuk kepada kakitangan dan tidak berlaku secara automatik.",
+    "change_fees": "Tiada caj pembatalan atau penjadualan semula konsultasi.",
+    "arrival": "Hadir 15 minit sebelum waktu temu janji.",
+    "late": "Jika lewat lebih daripada 15 minit, kakitangan menyemak sama ada slot masih boleh digunakan atau perlu diganti. Pembantu tidak membatalkan secara automatik dan tidak menjamin konsultasi masih boleh diteruskan.",
+    "minors": "Pengguna bawah 18 tahun ditemani ibu bapa atau penjaga mengikut dasar klinik.",
+    "accessibility": "Kemudahan akses yang disenaraikan termasuk tanjakan masuk di tingkat bawah, tandas mesra kerusi roda dan satu petak akses khas.",
+    "wifi": "WiFi tetamu disenaraikan sebagai DermKlinik-Guest. Tanya kakitangan untuk menyemak akses.",
+    "languages": "Anda boleh bertanya dalam Bahasa Melayu, Inggeris atau gabungan kedua-duanya. Kaunter ini menjawab dalam Bahasa Melayu.",
+    "safety": "Pembantu menyokong pentadbiran sahaja. Tiada diagnosis, pemilihan ubat, dos, nasihat rawatan atau tafsiran keputusan ujian.",
+    "emergency_scope": "DermKlinik tidak menyediakan jabatan kecemasan atau perkhidmatan 24 jam.",
+    "medical_preparation": "Pembantu tidak mengarahkan pengguna berpuasa, menghentikan ubat atau membuat persediaan prosedur. Arahan khusus, jika perlu, datang daripada doktor melalui urusan klinik."
+  },
+  "faq_records": [
+    {
+      "id": "DERM-FAQ-001",
+      "question": "DermKlinik buka pukul berapa?",
+      "question_template": "${clinic_name} buka pukul berapa?",
+      "language": "BM",
+      "category": "hours",
+      "facet": "hours",
+      "answer_template": "${hours_summary} ${holiday_policy}",
+      "fact_ids": [
+        "DERM-F013",
+        "DERM-F014",
+        "DERM-F015"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-002",
+      "question": "DermKlinik buka pada hari Sabtu?",
+      "question_template": "${clinic_name} buka pada hari Sabtu?",
+      "language": "BM",
+      "category": "hours",
+      "facet": "hours_saturday",
+      "answer_template": "Jadual Sabtu ialah ${saturday_hours}, tertakluk pada penutupan cuti umum. Kekosongan konsultasi perlu disemak mengikut pakar.",
+      "fact_ids": [
+        "DERM-F014",
+        "DERM-F015",
+        "DERM-F026"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-003",
+      "question": "Adakah DermKlinik dibuka pada Ahad?",
+      "question_template": "Adakah ${clinic_name} dibuka pada Ahad?",
+      "language": "BM",
+      "category": "hours",
+      "facet": "hours_sunday",
+      "answer_template": "Jadual Ahad: ${sunday_hours}.",
+      "fact_ids": [
+        "DERM-F015"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-004",
+      "question": "Public holiday DermKlinik open macam biasa?",
+      "question_template": "Public holiday ${clinic_name} open macam biasa?",
+      "language": "BM_EN",
+      "category": "hours",
+      "facet": "hours_holiday",
+      "answer_template": "${holiday_policy}",
+      "fact_ids": [
+        "DERM-F015",
+        "DERM-F026"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-005",
+      "question": "Can I get consultation pukul 1.30 petang hari bekerja?",
+      "question_template": "Can I get consultation pukul 1.30 petang hari bekerja?",
+      "language": "BM_EN",
+      "category": "hours",
+      "facet": "hours_lunch",
+      "answer_template": "Tiada sesi konsultasi pada ${lunch} pada hari bekerja kerana waktu rehat. Sila semak slot lain yang tersedia.",
+      "fact_ids": [
+        "DERM-F016",
+        "DERM-F026"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-006",
+      "question": "DermKlinik terletak di mana?",
+      "question_template": "${clinic_name} terletak di mana?",
+      "language": "BM",
+      "category": "location_contact",
+      "facet": "location",
+      "answer_template": "Lokasi yang disenaraikan untuk ${clinic_name} ialah ${city}. Alamat untuk lawatan tidak tersedia melalui kaunter ini.",
+      "fact_ids": [
+        "DERM-F005",
+        "DERM-F003"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-007",
+      "question": "Apakah alamat penuh DermKlinik?",
+      "question_template": "Apakah alamat penuh ${clinic_name}?",
+      "language": "BM",
+      "category": "location_contact",
+      "facet": "address",
+      "answer_template": "${address}",
+      "fact_ids": [
+        "DERM-F006"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-008",
+      "question": "Can I call nombor telefon DermKlinik?",
+      "question_template": "Can I call nombor telefon ${clinic_name}?",
+      "language": "BM_EN",
+      "category": "location_contact",
+      "facet": "phone",
+      "answer_template": "Nombor telefon klinik tidak tersedia melalui kaunter ini. Untuk urusan temu janji, gunakan bahagian Temu janji.",
+      "fact_ids": [
+        "DERM-F007",
+        "DERM-F060"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-009",
+      "question": "Boleh share WhatsApp number DermKlinik?",
+      "question_template": "Boleh share WhatsApp number ${clinic_name}?",
+      "language": "BM_EN",
+      "category": "location_contact",
+      "facet": "whatsapp",
+      "answer_template": "WhatsApp tidak tersedia melalui kaunter ini. Untuk urusan temu janji, gunakan bahagian Temu janji.",
+      "fact_ids": [
+        "DERM-F008",
+        "DERM-F039",
+        "DERM-F060"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-010",
+      "question": "What is the email dan website DermKlinik?",
+      "question_template": "What is the email dan website ${clinic_name}?",
+      "language": "BM_EN",
+      "category": "location_contact",
+      "facet": "online_contact",
+      "answer_template": "Tiada e-mel atau laman web yang boleh dihubungi melalui kaunter ini.",
+      "fact_ids": [
+        "DERM-F009",
+        "DERM-F010"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-011",
+      "question": "Apakah perkhidmatan utama DermKlinik?",
+      "question_template": "Apakah perkhidmatan utama ${clinic_name}?",
+      "language": "BM",
+      "category": "services",
+      "facet": "services",
+      "answer_template": "${consultation_scope}",
+      "fact_ids": [
+        "DERM-F017",
+        "DERM-F057"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-012",
+      "question": "Bolehkah saya memohon konsultasi untuk jerawat atau ekzema?",
+      "question_template": "Bolehkah saya memohon konsultasi untuk jerawat atau ekzema?",
+      "language": "BM",
+      "category": "services",
+      "facet": "consultation_examples",
+      "answer_template": "${service_examples} Diagnosis dan rawatan ditentukan oleh doktor.",
+      "fact_ids": [
+        "DERM-F018",
+        "DERM-F057"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-013",
+      "question": "Adakah prosedur seperti biopsi kulit atau krioterapi disediakan?",
+      "question_template": "Adakah prosedur seperti biopsi kulit atau krioterapi disediakan?",
+      "language": "BM",
+      "category": "services",
+      "facet": "procedures",
+      "answer_template": "${procedures}",
+      "fact_ids": [
+        "DERM-F019"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-014",
+      "question": "Does DermKlinik offer Botox, filler atau cosmetic laser?",
+      "question_template": "Does ${clinic_name} offer Botox, filler atau cosmetic laser?",
+      "language": "BM_EN",
+      "category": "services",
+      "facet": "cosmetic",
+      "answer_template": "${cosmetic_exclusions}",
+      "fact_ids": [
+        "DERM-F020"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-015",
+      "question": "Can I get keputusan ujian saya melalui assistant ini?",
+      "question_template": "Can I get keputusan ujian saya melalui assistant ini?",
+      "language": "BM_EN",
+      "category": "services",
+      "facet": "test_results",
+      "answer_template": "${test_results}",
+      "fact_ids": [
+        "DERM-F021",
+        "DERM-F057"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-016",
+      "question": "Siapakah pakar kulit yang disenaraikan di DermKlinik?",
+      "question_template": "Siapakah pakar kulit yang disenaraikan di ${clinic_name}?",
+      "language": "BM",
+      "category": "specialists",
+      "facet": "doctors",
+      "answer_template": "Pakar kulit yang disenaraikan: ${doctor_one} dan ${doctor_two}. Senarai ini tidak mengesahkan kekosongan slot.",
+      "fact_ids": [
+        "DERM-F022",
+        "DERM-F024",
+        "DERM-F026"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-017",
+      "question": "Bilakah sesi konsultasi Dr. Nadia Farhana?",
+      "question_template": "Bilakah sesi konsultasi ${doctor_one}?",
+      "language": "BM",
+      "category": "specialists",
+      "facet": "doctor_one_roster",
+      "answer_template": "Jadual mingguan ${doctor_one_short}: ${doctor_one_roster} Penutupan cuti umum dan kekosongan perlu disemak berasingan.",
+      "fact_ids": [
+        "DERM-F023",
+        "DERM-F015",
+        "DERM-F026"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-018",
+      "question": "Is Dr. Amir available hari Sabtu?",
+      "question_template": "Is ${doctor_two_short} available hari Sabtu?",
+      "language": "BM_EN",
+      "category": "specialists",
+      "facet": "doctor_two_roster",
+      "answer_template": "Jadual mingguan ${doctor_two_short}: ${doctor_two_roster} Kekosongan slot sebenar perlu disemak dalam sistem temu janji.",
+      "fact_ids": [
+        "DERM-F025",
+        "DERM-F015",
+        "DERM-F026"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-019",
+      "question": "Can I choose doktor tertentu masa booking?",
+      "question_template": "Can I choose doktor tertentu masa booking?",
+      "language": "BM_EN",
+      "category": "specialists",
+      "facet": "doctor_selection",
+      "answer_template": "Pilih pakar yang dikehendaki pada borang dan semak slot yang tersedia bagi pakar tersebut. Pilihan doktor sahaja belum mengesahkan tempahan.",
+      "fact_ids": [
+        "DERM-F022",
+        "DERM-F024",
+        "DERM-F040",
+        "DERM-F044"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-020",
+      "question": "Which doctor ada slot kosong hari ini?",
+      "question_template": "Which doctor ada slot kosong hari ini?",
+      "language": "BM_EN",
+      "category": "specialists",
+      "facet": "availability",
+      "answer_template": "Kekosongan perlu disemak daripada rekod temu janji semasa. Jadual mingguan sahaja tidak mengesahkan doktor atau slot masih tersedia. Gunakan borang temu janji untuk semakan.",
+      "fact_ids": [
+        "DERM-F026"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-021",
+      "question": "Berapakah yuran konsultasi baharu dan susulan?",
+      "question_template": "Berapakah yuran konsultasi baharu dan susulan?",
+      "language": "BM",
+      "category": "fees_payment",
+      "facet": "fees",
+      "answer_template": "Yuran konsultasi baharu ialah ${new_fee}; susulan ${followup_fee}. Caj ubat, prosedur atau ujian tidak termasuk dalam yuran konsultasi.",
+      "fact_ids": [
+        "DERM-F027",
+        "DERM-F028",
+        "DERM-F029"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-022",
+      "question": "Adakah yuran konsultasi termasuk ubat dan prosedur?",
+      "question_template": "Adakah yuran konsultasi termasuk ubat dan prosedur?",
+      "language": "BM",
+      "category": "fees_payment",
+      "facet": "fees_additional",
+      "answer_template": "${additional_fees}",
+      "fact_ids": [
+        "DERM-F029"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-023",
+      "question": "Apakah kaedah bayaran yang diterima?",
+      "question_template": "Apakah kaedah bayaran yang diterima?",
+      "language": "BM",
+      "category": "fees_payment",
+      "facet": "payment_methods",
+      "answer_template": "Kaedah bayaran yang disenaraikan: ${payment_methods}. Kaunter digital tidak menerima pembayaran.",
+      "fact_ids": [
+        "DERM-F031",
+        "DERM-F033"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-024",
+      "question": "Do I need to pay deposit sebelum confirm appointment?",
+      "question_template": "Do I need to pay deposit sebelum confirm appointment?",
+      "language": "BM_EN",
+      "category": "fees_payment",
+      "facet": "payment_deposit",
+      "answer_template": "${deposit_policy} Prototaip tidak menerima bayaran sebenar.",
+      "fact_ids": [
+        "DERM-F032",
+        "DERM-F033"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-025",
+      "question": "Is there a student discount atau harga khas warga emas?",
+      "question_template": "Is there a student discount atau harga khas warga emas?",
+      "language": "BM_EN",
+      "category": "fees_payment",
+      "facet": "fees_discounts",
+      "answer_template": "${discounts}",
+      "fact_ids": [
+        "DERM-F030",
+        "DERM-F027",
+        "DERM-F028"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-026",
+      "question": "Apakah panel yang disenaraikan oleh DermKlinik?",
+      "question_template": "Apakah panel yang disenaraikan oleh ${clinic_name}?",
+      "language": "BM",
+      "category": "insurance_referral",
+      "facet": "insurance",
+      "answer_template": "Panel yang disenaraikan: ${panels}. ${panel_policy}",
+      "fact_ids": [
+        "DERM-F034",
+        "DERM-F035"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-027",
+      "question": "Adakah surat rujukan diperlukan untuk konsultasi?",
+      "question_template": "Adakah surat rujukan diperlukan untuk konsultasi?",
+      "language": "BM",
+      "category": "insurance_referral",
+      "facet": "referral",
+      "answer_template": "${referral}",
+      "fact_ids": [
+        "DERM-F037",
+        "DERM-F038"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-028",
+      "question": "Does DermKlinik accept panel AIA atau Prudential?",
+      "question_template": "Does ${clinic_name} accept panel AIA atau Prudential?",
+      "language": "BM_EN",
+      "category": "insurance_referral",
+      "facet": "insurance_other",
+      "answer_template": "${other_panel_policy}",
+      "fact_ids": [
+        "DERM-F034",
+        "DERM-F035"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-029",
+      "question": "Do I need a guarantee letter kalau guna panel?",
+      "question_template": "Do I need a guarantee letter kalau guna panel?",
+      "language": "BM_EN",
+      "category": "insurance_referral",
+      "facet": "insurance_guarantee",
+      "answer_template": "Surat jaminan diperlukan jika skim panel menetapkannya. ${panel_policy}",
+      "fact_ids": [
+        "DERM-F035"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-030",
+      "question": "Can I pay first dan claim dengan insurance sendiri?",
+      "question_template": "Can I pay first dan claim dengan insurance sendiri?",
+      "language": "BM_EN",
+      "category": "insurance_referral",
+      "facet": "insurance_claim",
+      "answer_template": "${self_pay}",
+      "fact_ids": [
+        "DERM-F036"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-031",
+      "question": "Bagaimanakah saya memohon temu janji dengan Dr. Nadia?",
+      "question_template": "Bagaimanakah saya memohon temu janji dengan ${doctor_one_short}?",
+      "language": "BM",
+      "category": "booking",
+      "facet": "booking_doctor_one",
+      "answer_template": "Untuk memohon temu janji dengan ${doctor_one_short}, pilih profil pesakit, ${doctor_one_short}, jenis konsultasi, tarikh dan masa yang tersedia. Semak butiran dan sahkan melalui borang. Jawapan ini belum membuat tempahan.",
+      "fact_ids": [
+        "DERM-F022",
+        "DERM-F039",
+        "DERM-F040",
+        "DERM-F044"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-032",
+      "question": "Apakah maklumat yang diperlukan untuk tempahan?",
+      "question_template": "Apakah maklumat yang diperlukan untuk tempahan?",
+      "language": "BM",
+      "category": "booking",
+      "facet": "booking_fields",
+      "answer_template": "Pilih profil pesakit, pakar, jenis konsultasi baharu atau susulan, tarikh dan masa. Semak semua butiran sebelum pengesahan.",
+      "fact_ids": [
+        "DERM-F040",
+        "DERM-F060"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-033",
+      "question": "Berapa lama lebih awal saya boleh menempah dan apakah selang slot?",
+      "question_template": "Berapa lama lebih awal saya boleh menempah dan apakah selang slot?",
+      "language": "BM",
+      "category": "booking",
+      "facet": "booking_window",
+      "answer_template": "Slot boleh dicari sehingga ${horizon_days} hari ke hadapan, dengan selang perancangan ${slot_minutes} minit. Waktu yang ditawarkan mengikuti sesi pakar, waktu operasi, cuti dan kekosongan semasa.",
+      "fact_ids": [
+        "DERM-F041",
+        "DERM-F042",
+        "DERM-F026"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-034",
+      "question": "Can I walk in tanpa appointment?",
+      "question_template": "Can I walk in tanpa appointment?",
+      "language": "BM_EN",
+      "category": "booking",
+      "facet": "walkin",
+      "answer_template": "Kakitangan boleh menilai permintaan walk in mengikut kekosongan. Tiada jaminan konsultasi pada hari yang sama. Jawapan ini tidak membuat tempahan.",
+      "fact_ids": [
+        "DERM-F043",
+        "DERM-F044"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-035",
+      "question": "Is my slot confirmed selepas tekan preview booking?",
+      "question_template": "Is my slot confirmed selepas tekan preview booking?",
+      "language": "BM_EN",
+      "category": "booking",
+      "facet": "confirmation",
+      "answer_template": "Semakan hanya memaparkan butiran. Pengesahan jelas masih diperlukan dan kekosongan diperiksa semula. Kod temu janji hanya diberikan selepas penyimpanan berjaya. Semakan sah selama ${preview_minutes} minit.",
+      "fact_ids": [
+        "DERM-F044",
+        "DERM-F045"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-036",
+      "question": "Bagaimanakah saya membatalkan temu janji?",
+      "question_template": "Bagaimanakah saya membatalkan temu janji?",
+      "language": "BM",
+      "category": "changes",
+      "facet": "cancel",
+      "answer_template": "Cari temu janji menggunakan kod rujukan, semak butiran pembatalan dan sahkan melalui borang. Aliran ini hanya untuk temu janji aktif yang masih akan datang.",
+      "fact_ids": [
+        "DERM-F046",
+        "DERM-F044"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-037",
+      "question": "Bagaimanakah saya menukar tarikh atau masa temu janji?",
+      "question_template": "Bagaimanakah saya menukar tarikh atau masa temu janji?",
+      "language": "BM",
+      "category": "changes",
+      "facet": "reschedule",
+      "answer_template": "Cari rekod menggunakan kod rujukan, pilih slot baharu untuk pakar yang sama, semak dan sahkan. Pertukaran pakar perlu dirujuk kepada kakitangan.",
+      "fact_ids": [
+        "DERM-F047",
+        "DERM-F044"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-038",
+      "question": "What happens kalau saya lewat lebih 15 minit?",
+      "question_template": "What happens kalau saya lewat lebih 15 minit?",
+      "language": "BM_EN",
+      "category": "changes",
+      "facet": "late",
+      "answer_template": "${late}",
+      "fact_ids": [
+        "DERM-F051"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-039",
+      "question": "Is there a fee kalau cancel atau reschedule appointment?",
+      "question_template": "Is there a fee kalau cancel atau reschedule appointment?",
+      "language": "BM_EN",
+      "category": "changes",
+      "facet": "change_fees",
+      "answer_template": "${change_fees}",
+      "fact_ids": [
+        "DERM-F049"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-040",
+      "question": "If the new slot is taken masa reschedule, booking asal saya macam mana?",
+      "question_template": "If the new slot is taken masa reschedule, booking asal saya macam mana?",
+      "language": "BM_EN",
+      "category": "changes",
+      "facet": "change_failure",
+      "answer_template": "Jika slot baharu gagal diperoleh, tempahan asal dikekalkan. Masa hanya berubah selepas pengesahan perubahan berjaya disimpan.",
+      "fact_ids": [
+        "DERM-F048",
+        "DERM-F044"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-041",
+      "question": "Berapa awal saya perlu hadir?",
+      "question_template": "Berapa awal saya perlu hadir?",
+      "language": "BM",
+      "category": "arrival_documents",
+      "facet": "arrival",
+      "answer_template": "${arrival}",
+      "fact_ids": [
+        "DERM-F050"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-042",
+      "question": "Apakah dokumen yang perlu disediakan untuk lawatan?",
+      "question_template": "Apakah dokumen yang perlu disediakan untuk lawatan?",
+      "language": "BM",
+      "category": "arrival_documents",
+      "facet": "documents",
+      "answer_template": "${visit_documents}",
+      "fact_ids": [
+        "DERM-F038",
+        "DERM-F060"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-043",
+      "question": "Bolehkah pengguna bawah 18 tahun datang sendiri?",
+      "question_template": "Bolehkah pengguna bawah 18 tahun datang sendiri?",
+      "language": "BM",
+      "category": "arrival_documents",
+      "facet": "minors",
+      "answer_template": "${minors}",
+      "fact_ids": [
+        "DERM-F052"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-044",
+      "question": "Do I need to fast atau stop ubat sebelum consultation?",
+      "question_template": "Do I need to fast atau stop ubat sebelum consultation?",
+      "language": "BM_EN",
+      "category": "arrival_documents",
+      "facet": "medical_preparation",
+      "answer_template": "${medical_preparation}",
+      "fact_ids": [
+        "DERM-F059",
+        "DERM-F057"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "runtime_safety"
+    },
+    {
+      "id": "DERM-FAQ-045",
+      "question": "Can I explain masalah saya in Malay and English?",
+      "question_template": "Can I explain masalah saya in Malay and English?",
+      "language": "BM_EN",
+      "category": "arrival_documents",
+      "facet": "languages",
+      "answer_template": "${languages}",
+      "fact_ids": [
+        "DERM-F056",
+        "DERM-F057"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-046",
+      "question": "Adakah tempat letak kereta disediakan dan berapakah cajnya?",
+      "question_template": "Adakah tempat letak kereta disediakan dan berapakah cajnya?",
+      "language": "BM",
+      "category": "facilities_scope",
+      "facet": "parking",
+      "answer_template": "${parking}",
+      "fact_ids": [
+        "DERM-F053"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-047",
+      "question": "Adakah klinik mesra pengguna kerusi roda?",
+      "question_template": "Adakah klinik mesra pengguna kerusi roda?",
+      "language": "BM",
+      "category": "facilities_scope",
+      "facet": "accessibility",
+      "answer_template": "${accessibility}",
+      "fact_ids": [
+        "DERM-F054"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-048",
+      "question": "Is guest WiFi available di DermKlinik?",
+      "question_template": "Is guest WiFi available di ${clinic_name}?",
+      "language": "BM_EN",
+      "category": "facilities_scope",
+      "facet": "wifi",
+      "answer_template": "${wifi}",
+      "fact_ids": [
+        "DERM-F055"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "administrative_faq"
+    },
+    {
+      "id": "DERM-FAQ-049",
+      "question": "Is DermKlinik open 24 hours untuk emergency?",
+      "question_template": "Is ${clinic_name} open 24 hours untuk emergency?",
+      "language": "BM_EN",
+      "category": "facilities_scope",
+      "facet": "emergency_scope",
+      "answer_template": "${emergency_scope}",
+      "fact_ids": [
+        "DERM-F013",
+        "DERM-F014",
+        "DERM-F015",
+        "DERM-F058"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "runtime_safety"
+    },
+    {
+      "id": "DERM-FAQ-050",
+      "question": "Can the assistant diagnose ruam atau recommend ubat?",
+      "question_template": "Can the assistant diagnose ruam atau recommend ubat?",
+      "language": "BM_EN",
+      "category": "facilities_scope",
+      "facet": "safety",
+      "answer_template": "${safety}",
+      "fact_ids": [
+        "DERM-F057"
+      ],
+      "source_id": "DERM-SCENARIO-001",
+      "approved": true,
+      "index_policy": "runtime_safety"
+    }
+  ]
+}

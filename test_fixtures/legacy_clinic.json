@@ -1,0 +1,21 @@
+{
+  "version": "clinic-example-1.1",
+  "name": "Klinik Contoh",
+  "fictional": true,
+  "location": "Shah Alam",
+  "full_address": null,
+  "services": ["konsultasi pakar kulit"],
+  "consultation_price": null,
+  "insurance_panels": null,
+  "parking": null,
+  "booking_connected": true,
+  "hours": {
+    "isnin": {"open": "09:00", "close": "17:00"},
+    "selasa": {"open": "09:00", "close": "17:00"},
+    "rabu": {"open": "09:00", "close": "17:00"},
+    "khamis": {"open": "09:00", "close": "17:00"},
+    "jumaat": {"open": "09:00", "close": "17:00"},
+    "sabtu": null,
+    "ahad": null
+  }
+}

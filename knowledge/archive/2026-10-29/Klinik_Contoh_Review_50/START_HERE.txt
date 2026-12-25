@@ -1,0 +1,20 @@
+﻿KLINIK CONTOH REVIEW PACKAGE
+
+Open 03_Review_Klinik_Contoh.html in a browser to read the complete pack.
+Use 01_Klinik_Contoh_Fact_Sheet.txt to review the clinic facts and seven new fictional choices.
+Use 02_Klinik_Contoh_FAQ_50.txt to review all 50 questions and proposed Malay answers.
+TXT files can be edited in Notepad or VS Code. The HTML file is a reading/printing view; it does not save review decisions.
+
+There are 25 BM questions and 25 Malay-English questions across 10 categories.
+All 50 entries are pending review. No supervisor approval is implied.
+New fictional fees, address, payment methods, referral policy, parking and arrival guidance are drafts.
+Existing insurance, phone, WhatsApp, holiday, additional-charge and accessibility unknowns remain explicit.
+
+The JSON/JSONL files support later processing. They are not directly compatible with the current extra_faqs.json loader.
+Do not copy these files over clinic_data.json, extra_faqs.json or the current index.
+The existing loader will need review-aware import support and support for multiple distinct FAQs per broad category.
+Do not bulk approve entries by changing one flag. Review the linked facts and each question first.
+Appointment availability/actions must continue to use the live database with explicit confirmation.
+
+This is a development knowledge collection, not the held-out RAGAS, intent, safety or speech evaluation sets.
+No live clinic facts, appointment records or original test exports were modified.

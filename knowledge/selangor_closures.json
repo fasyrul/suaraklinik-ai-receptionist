@@ -1,0 +1,45 @@
+{
+  "version": "selangor-closures-2026-2027-1",
+  "region": "Selangor",
+  "coverage_start": "2026-10-29",
+  "coverage_end": "2027-12-31",
+  "reviewed_on": "2026-11-22",
+  "note": "Snapshot of published Selangor federal and state public holidays for Q4 2026 and 2027, including Sunday replacement days under Section 3 of the Holidays Act 1951. Islamic calendar dates remain subject to official announcement/moon sighting; new declarations require review. Extend coverage before offering 2028 dates.",
+  "closed_dates": {
+    "2026-11-08": "Hari Deepavali",
+    "2026-11-09": "Hari gantian Deepavali (Ahad)",
+    "2026-12-11": "Hari Keputeraan Sultan Selangor",
+    "2026-12-25": "Hari Krismas",
+    "2027-01-01": "Tahun Baharu 2027",
+    "2027-01-22": "Hari Thaipusam",
+    "2027-02-06": "Tahun Baharu Cina",
+    "2027-02-07": "Tahun Baharu Cina (Hari Kedua)",
+    "2027-02-08": "Hari gantian Tahun Baharu Cina (Ahad)",
+    "2027-02-24": "Hari Nuzul Al-Quran",
+    "2027-03-10": "Hari Raya Aidilfitri (tertakluk pengisytiharan rasmi)",
+    "2027-03-11": "Hari Raya Aidilfitri Hari Kedua (tertakluk pengisytiharan rasmi)",
+    "2027-05-01": "Hari Pekerja",
+    "2027-05-17": "Hari Raya Aidiladha (tertakluk pengisytiharan rasmi)",
+    "2027-05-20": "Hari Wesak",
+    "2027-06-06": "Awal Muharram (tertakluk pengisytiharan rasmi)",
+    "2027-06-07": "Hari Keputeraan Rasmi Yang di-Pertuan Agong",
+    "2027-06-08": "Hari gantian Awal Muharram (Ahad; Isnin cuti umum)",
+    "2027-08-15": "Maulidur Rasul (tertakluk pengisytiharan rasmi)",
+    "2027-08-16": "Hari gantian Maulidur Rasul (Ahad)",
+    "2027-08-31": "Hari Kebangsaan",
+    "2027-09-16": "Hari Malaysia",
+    "2027-10-28": "Hari Deepavali",
+    "2027-12-11": "Hari Keputeraan Sultan Selangor",
+    "2027-12-25": "Hari Krismas"
+  },
+  "sources": [
+    {
+      "url": "https://www.kabinet.gov.my/storage/2025/08/HKA-2026.pdf",
+      "basis": "Published federal/state 2026 table; remaining applicable Selangor dates."
+    },
+    {
+      "url": "https://www.kabinet.gov.my/",
+      "basis": "Published Malaysian federal/Selangor public-holiday schedule (2026-2027) and Sunday substitute-holiday rule under Section 3 of the Holidays Act 1951 (2026-11-09, 2027-02-08, 2027-06-08, 2027-08-16)."
+    }
+  ]
+}
